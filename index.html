@@ -1,262 +1,305 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nur Hazirah Fatini | SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCST1133 E-Portfolio · Nur Hazirah Fatini</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <h1>Nur Hazirah Fatini</h1>
-    <p>Year 1 Computing Student | Interested in Data Engineering</p>
-    <nav>
-      <a href="#about">Profile</a>
-      <a href="#journey">Learning Journey</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-      <a href="#summary">Learning Summary</a>
-      <a href="#sources">Sources</a>
-    </nav>
-    <div class="theme-toggle-container">
-  <div class="theme-label">
-    <span>◐</span>
-    <span>Dark Mode</span>
-  </div>
-
-  <label class="switch">
-    <input type="checkbox" id="theme-toggle">
-    <span class="slider"></span>
-  </label>
-</div>
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <img src="images/utm-fc-logo.png" alt="UTM Logo" class="fc-logo" />
+        <div>
+          <span class="kicker">SCST1133 · Data Engineering Ecosystem</span>
+          <strong class="brand-title">Individual E-Portfolio</strong>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Section navigation">
+        <a href="#profile">Profile</a>
+        <a href="#journey">Journey</a>
+        <a href="#work">Work &amp; Evidence</a>
+        <a href="#reflections">Reflections</a>
+        <a href="#summary">Summary</a>
+        <a href="#sources">Sources</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-   
-    <!-- A. HOME & PROFESSIONAL PROFILE -->
-    <section id="about">
-
-      <h2>Home & Professional Profile</h2>
-
-      <div class="profile-intro">
-
-         <div class="profile-text">
-
-    <h1>Nur Hazirah Fatini</h1>
-
-    <h3>Year 1 Computing Student | Aspiring Data Engineering Professional</h3>
-
-  </div>
-
-</div>
-    <p>
-        I am a Year 1 computing student with an interest in data
-        engineering, technology and problem solving. Through my studies,
-        I am developing my knowledge of computing, programming and data
-        related concepts.
-      </p>
-
-      <p>
-        This e-portfolio documents my learning journey, activities and
-        reflections throughout SCST1133 Data Engineering Ecosystem.
-      </p>
-
-      <h3>Programme</h3>
-
-      <p>
-        Bachelor in Computer Science (Data Engineering) with Honours
-      </p>
-
-
-      <h3>Skills & Interests</h3>
-
-      <ul>
-        <li>Data Engineering</li>
-        <li>Programming</li>
-        <li>Data and Technology</li>
-        <li>Problem Solving</li>
-        <li>Cloud Computing</li>
-        <li>Data Analysis</li>
-      </ul>
-
-<h3>My Links</h3>
-
-      <p>
-        <a href="https://github.com/hazirahfatini"
-           target="_blank">
-          GitHub Profile
-        </a>
-      </p>
-
-  
+  <main class="container">
+    <!-- A. HOME AND PROFESSIONAL PROFILE -->
+    <section id="profile" class="panel profile-panel">
+      <img src="images/profile-photo.jpg" alt="Nur Hazirah Fatini profile photo" class="avatar" />
+      <div class="profile-body">
+        <span class="pill">Computing Student · Data Engineering Interest</span>
+        <h1>[Nur Hazirah Fatini]</h1>
+        <p class="subtitle">Bachelor in Computer Science (Data Engineering) · UTM Faculty of Computing</p>
+        <p>
+          I am a UTM computing student interested in data engineering and turning messy data into clear, dependable insights for decision-making. SCST1133 has shaped how I look at data lifecycles, trade-offs, and responsibility in real-world projects. I use this e-portfolio to track my selected work, reflections, and progress throughout the course.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Skills: Data Engineering Lifecycle, Transformation &amp; Serving, Git &amp; GitHub (Repos &amp; Project Boards), Consulting Proposal &amp; Timeline Planning,</span>
+          <span class="tag">Focus: Data Quality &amp; Drift Awareness, Requirement Framing, Decision-Oriented Reporting</span>
+        </div>
+        <div class="cta-row">
+          <a href="https://github.com/hazirahfatini" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Profile</a>
+          <a href="https://www.linkedin.com/in/hazirah-fatini-635b99445/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn (Optional)</a>
+        </div>
+        <p class="micro-note">No private phone number, home address, password, or token is published here.</p>
+      </div>
     </section>
-
 
     <!-- B. LEARNING JOURNEY -->
-    <section id="journey">
+    <section id="journey" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">B</span>
+        <div>
+          <h2>Learning Journey</h2>
+          <p>Connecting SCST1133 themes, tools, and engineering practices.</p>
+        </div>
+      </div>
 
-      <h2>Learning Journey</h2>
+      <div class="theme-pills" role="tablist" aria-label="SCST1133 themes">
+        <button class="theme-btn active" data-theme="all" type="button">All Themes</button>
+        <button class="theme-btn" data-theme="foundations" type="button">Foundations</button>
+        <button class="theme-btn" data-theme="landscape" type="button">Landscape</button>
+        <button class="theme-btn" data-theme="ecosystem" type="button">Ecosystem</button>
+        <button class="theme-btn" data-theme="lifecycle" type="button">Lifecycle</button>
+        <button class="theme-btn" data-theme="responsibility" type="button">Responsibility</button>
+        <button class="theme-btn" data-theme="innovation" type="button">Innovation</button>
+      </div>
 
-      <p>
-        My learning journey in SCST1133 will be updated throughout
-        the semester as I explore different topics related to the
-        data engineering ecosystem.
-      </p>
-
+      <div class="grid-2">
+        <article class="mini-card" data-theme="foundations">
+          <h3>Foundations</h3>
+          <p>Computing concepts and digital tools that support structured data workflows. <em>[Add your note]</em></p>
+        </article>
+        <article class="mini-card" data-theme="landscape">
+          <h3>Landscape</h3>
+          <p>How data engineering sits across analytics, data science, and business operations. <em>[Add your note]</em></p>
+        </article>
+        <article class="mini-card" data-theme="ecosystem">
+          <h3>Ecosystem</h3>
+          <p>Roles, stakeholders, collaboration, and tools across real-world data teams. <em>[Add your note]</em></p>
+        </article>
+        <article class="mini-card" data-theme="lifecycle">
+          <h3>Lifecycle</h3>
+          <p>Ingestion, storage, transformation, validation, and serving data reliably. <em>[Add your note]</em></p>
+        </article>
+        <article class="mini-card" data-theme="responsibility">
+          <h3>Responsibility</h3>
+          <p>Governance, privacy, data accuracy, and ethical choices throughout delivery. <em>[Add your note]</em></p>
+        </article>
+        <article class="mini-card" data-theme="innovation">
+          <h3>Innovation</h3>
+          <p>Modern practices, structured problem framing, and consulting design thinking. <em>[Add your note]</em></p>
+        </article>
+      </div>
     </section>
 
-
-    <!-- C. SELECTED WORK & EVIDENCE -->
-    <section id="work">
-
-      <!-- C. SELECTED WORK & EVIDENCE -->
-<section id="work">
-
-  <h2>Selected Work & Evidence</h2>
-
-  <p class="section-intro">
-    This section presents selected activities and evidence from my
-    learning journey in SCST1133 Data Engineering Ecosystem.
-  </p>
-
-  <div class="work-grid">
-
-    <!-- Industry Talk -->
-    <article class="work-card">
-      <span class="work-number">01</span>
-
-      <h3>Industry Talk</h3>
-
-      <p>
-        An opportunity to learn about the data engineering industry,
-        professional practices and real-world experiences from
-        industry professionals.
-      </p>
-
-      <span class="work-status">Upcoming</span>
-
-      <div class="work-meta">
-        SCST1133 · Industry Exposure
+    <!-- C. SELECTED WORK AND EVIDENCE -->
+    <section id="work" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">C</span>
+        <div>
+          <h2>Selected Work and Evidence</h2>
+          <p>Filter artifacts by Course Learning Outcome (CLO) to inspect supporting evidence.</p>
+        </div>
       </div>
-    </article>
 
-
-    <!-- Industry Visit -->
-    <article class="work-card">
-      <span class="work-number">02</span>
-
-      <h3>Industry Visit</h3>
-
-      <p>
-        An opportunity to observe how data, technology and computing
-        are applied in a real industry environment.
-      </p>
-
-      <span class="work-status">Coming Soon</span>
-
-      <div class="work-meta">
-        SCST1133 · Industry Experience
+      <div class="filter-bar">
+        <button class="filter-btn active" data-clo="ALL" type="button">All Work</button>
+        <button class="filter-btn" data-clo="CLO1" type="button">CLO1 · Explain</button>
+        <button class="filter-btn" data-clo="CLO2" type="button">CLO2 · Construct</button>
+        <button class="filter-btn" data-clo="CLO3" type="button">CLO3 · Develop</button>
       </div>
-    </article>
 
+        <article class="artifact-card" data-clos="CLO1 CLO3">
+          <div class="artifact-top">
+            <h3>Industry Talk &amp; Academic Writing — Dr. Zahari Othman</h3>
+            <span class="clo-chip">CLO1 · CLO3</span>
+          </div>
+          <p>
+            <strong>Focus &amp; Contribution:</strong> Academic writing insights from Dr. Zahari Othman's talk,
+            structured note-taking/summary, and how clear scholarly/technical writing supports responsible
+            communication in computing and data engineering work.
+          </p>
+          <p class="evidence-links">
+            <strong>Evidence:</strong>
+            <a href="artifacts/[your-academic-writing-notes-or-report.pdf]" target="_blank" rel="noopener noreferrer">Academic Writing Notes / File</a>
+          </p>
+        </article>
+      </div> <!-- penutup div.stack -->
+    </section> <!-- penutup section#work -->
 
-    <!-- Lifecycle Video -->
-    <article class="work-card">
-      <span class="work-number">03</span>
+      <div class="stack">
+        <article class="work-card" data-clos="CLO1 CLO2">
+          <div class="work-head">
+            <h3>Google Flu Trends — Data Engineering Lifecycle Video (S02-G7)</h3>
+            <span class="clo-chip">CLO1 · CLO2</span>
+          </div>
+          <p>
+            <strong>My Contribution:</strong> Focused on Transformation &amp; Serving (query filtering at scale,
+            regression signal estimation, serving outputs, and 2013 drift lessons), slides, script, and GitHub tracking.
+          </p>
+          <p class="work-links">
+            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment1" target="_blank" rel="noopener noreferrer">Repo 1</a> ·
+            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment2" target="_blank" rel="noopener noreferrer">Repo 2</a> ·
+            <a href="https://youtu.be/HJHXenDgu6o" target="_blank" rel="noopener noreferrer">Video / Slides</a>
+          </p>
+        </article>
 
-      <h3>Data Engineering Lifecycle Video</h3>
+        <article class="work-card" data-clos="CLO1 CLO2 CLO3">
+          <div class="work-head">
+            <h3>Retail360 — Analytics Engineering Consulting Proposal (12-Week Plan)</h3>
+            <span class="clo-chip">CLO1 · CLO2 · CLO3</span>
+          </div>
+          <p>
+            <strong>My Contribution:</strong> Problem framing for 10 Klang Valley stores, client clarifying questions,
+            assumptions, non-coding solution rationale, and 12-week execution timeline.
+          </p>
+          <p class="work-links">
+            <a href="[Link to Proposal Slides or Notes]" target="_blank" rel="noopener noreferrer">Proposal Deck / Notes</a>
+          </p>
+        </article>
 
-      <p>
-        A course activity exploring the stages and processes involved
-        in the data engineering lifecycle.
-      </p>
-
-      <span class="work-status">Coming Soon</span>
-
-      <div class="work-meta">
-        SCST1133 · Data Engineering Lifecycle
+        <article class="work-card" data-clos="CLO2 CLO3">
+          <div class="work-head">
+            <h3>[Additional Artifact: Figma / Industry Talk / Industry Visit / Data Acquisition]</h3>
+            <span class="clo-chip">CLO2 · CLO3</span>
+          </div>
+          <p>
+            <strong>My Contribution:</strong> [Summarise what you produced, key insights/prototype, and your individual role.]
+          </p>
+          <p class="work-links">
+            <a href="[Link to Artifact / File]" target="_blank" rel="noopener noreferrer">View Evidence</a>
+          </p>
+        </article>
       </div>
-    </article>
-
-
-    <!-- Other Evidence -->
-    <article class="work-card">
-      <span class="work-number">04</span>
-
-      <h3>Other Selected Evidence</h3>
-
-      <p>
-        Additional coursework, activities, presentations or learning
-        evidence will be added here throughout the semester.
-      </p>
-
-      <span class="work-status">Will Be Updated</span>
-
-      <div class="work-meta">
-        SCST1133 · Coursework
-      </div>
-    </article>
-
-  </div>
-
-</section>
-
     </section>
 
+    <!-- D. REFLECTION ON ARTIFACTS -->
+    <section id="reflections" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">D</span>
+        <div>
+          <h2>Reflection on Artifacts</h2>
+          <p>Connected reflections covering contribution, learning, decisions/challenges, CLO links, and improvements.</p>
+        </div>
+      </div>
 
-    <!-- D. REFLECTION -->
-    <section id="reflection">
+      <details class="ref-item">
+        <summary>Reflection · Academic Writing Talk (Dr. Zahari Othman)</summary>
+        <p>
+          Attending Dr. Zahari Othman's talk on academic writing helped me see why clear structure,
+          proper attribution, and precise arguments matter just as much as technical work in computing
+          and data engineering (supporting <strong>CLO1</strong> and <strong>CLO3</strong>). A practical
+          challenge was turning broad talk points into concise, accurate academic notes without losing
+          nuance or copying phrasing directly. Going forward, I want to apply stronger outlining and
+          source tracking habits across my technical reports and e-portfolio reflections.
+        </p>
+      </details>
+    </section> <!-- penutup section#reflections -->
 
-      <h2>Reflection on Artifacts</h2>
+      <details class="ref-item" open>
+        <summary>Reflection 1 · Google Flu Trends Lifecycle Video (CLO1 &amp; CLO2)</summary>
+        <p>
+         For the Google Flu Trends assignment, I contributed to the Transformation and Serving stages of the data engineering lifecycle 
+          by developing visual slides, preparing script explanations, and organising progress tracking so the workflow 
+          could be explained clearly to our audience. Working on query filtering at scale, regression-based signal 
+          estimation, and serving outputs alongside the 2013 data drift lesson helped me apply systems thinking and 
+          lifecycle concepts, showing how raw search signals require careful validation, privacy protection, and 
+          transformation before they can reliably inform public health decisions (supporting CLO1 and CLO2). A key 
+          challenge was deciding how to keep technical stages accurate without overwhelming viewers with jargon, so 
+          I prioritised clear stage boundaries and concrete examples of why signal drift degrades predictions over time. 
+          If I revise this artifact next, I would add a clearer visual comparison showing how early data quality and 
+          drift checks prevent flawed downstream outputs.
+        </p>
+      </details>
 
-      <p>
-        Reflections will be added after completing the major
-        SCST1133 activities and reviewing what I learned from
-        each experience.
-      </p>
-
+      <details class="ref-item">
+        <summary>Reflection 2 · Retail360 Proposal &amp; Other Selected Artifacts (CLO1–CLO3)</summary>
+        <p>
+          [Write your connected reflection for Retail360 and your other selected artifacts: contribution,
+          lifecycle/ecosystem concepts applied, key trade-offs or challenges, CLO mapping, and future improvements.]
+        </p>
+      </details>
     </section>
-
 
     <!-- E. COURSE LEARNING SUMMARY -->
-    <section id="summary">
-
-      <h2>Course Learning Summary</h2>
-
+    <section id="summary" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">E</span>
+        <div>
+          <h2>Course Learning Summary</h2>
+          <p>Key takeaways, how your view of data engineering evolved, and next learning goals.</p>
+        </div>
+      </div>
       <p>
-        This section will be updated throughout the course to
-        summarise the knowledge, skills and experiences I gain
-        from SCST1133.
+        [Summarise what you learned in SCST1133, how your perspective shifted from isolated tools/outputs to
+        end-to-end data quality, governance, and decision impact, and what skills you plan to deepen next.]
       </p>
-
     </section>
 
-
-    <!-- F. SOURCES & ACKNOWLEDGEMENTS -->
-    <section id="sources">
-
-      <h2>Sources & Acknowledgements</h2>
-
-      <p>
-        This section will contain the sources, images, data,
-        code, digital tools and other materials used in the
-        development of this e-portfolio.
-      </p>
-
+    <!-- F. SOURCES AND ACKNOWLEDGEMENTS -->
+    <section id="sources" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">F</span>
+        <div>
+          <h2>Sources and Acknowledgements</h2>
+          <p>Credits for course materials, references, templates, and digital/AI assistance.</p>
+        </div>
+      </div>
+      <ul class="ref-list">
+        <li><strong>Course &amp; Case Materials:</strong> UTM SCST1133 lecture/sharing materials, Google Flu Trends case, and Retail360 case brief.</li>
+        <li><strong>References &amp; Templates:</strong> [List papers, books, slide templates, icons, or images used].</li>
+        <li><strong>Digital &amp; AI Tools Disclosure:</strong> [Explain clearly when and how digital/AI tools assisted in drafting, structuring layout/code, or refining notes, with final work reviewed and written in your own words].</li>
+      </ul>
     </section>
-
   </main>
 
-  <footer>
-    <p>© 2026 Nur Hazirah Fatini | SCST1133 E-Portfolio</p>
+  <footer class="footer">
+    <div class="container">
+      <p>SCST1133 Data Engineering Ecosystem · Hosted on GitHub Pages</p>
+    </div>
   </footer>
-<script>
-  const toggle = document.getElementById("theme-toggle");
 
-  toggle.addEventListener("change", function () {
-    document.body.classList.toggle("dark-mode");
-  });
-</script>
+  <script>
+    // CLO filter for Selected Work
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const workCards = document.querySelectorAll('.work-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const selected = btn.dataset.clo;
+
+        workCards.forEach((card) => {
+          const clos = card.dataset.clos.split(' ');
+          card.style.display = selected === 'ALL' || clos.includes(selected) ? 'block' : 'none';
+        });
+      });
+    });
+
+    // Theme highlight for Learning Journey
+    const themeButtons = document.querySelectorAll('.theme-btn');
+    const themeCards = document.querySelectorAll('.mini-card');
+
+    themeButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        themeButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const theme = btn.dataset.theme;
+
+        themeCards.forEach((card) => {
+          const isMatch = theme === 'all' || card.dataset.theme === theme;
+          card.classList.toggle('dimmed', !isMatch);
+          card.classList.toggle('highlighted', theme !== 'all' && isMatch);
+        });
+      });
+    });
+  </script>
 </body>
-
 </html>
