@@ -178,72 +178,73 @@
     </section>
 
     <!-- D. REFLECTION ON ARTIFACTS -->
-    <section id="reflections" class="panel">
+<section id="reflections" class="panel">
       <div class="sec-header">
         <span class="sec-badge">D</span>
         <div>
           <h2>Reflections on Artifacts</h2>
-          <p>Select a topic below to read the reflection. Click again or switch tabs to keep the view clean.</p>
+          <p>Select an item below to expand its reflection.</p>
         </div>
       </div>
 
-      <div class="ref-tabs" role="tablist" aria-label="Artifact reflections">
-        <button type="button" class="ref-tab-btn" data-ref="academic">
-          1. Academic Writing (Dr. Zahari Othman)
-        </button>
-        <button type="button" class="ref-tab-btn" data-ref="flu">
-          2. Google Flu Trends Case Study
-        </button>
-        <button type="button" class="ref-tab-btn" data-ref="retail360">
-          3. Retail360 Consulting Proposal
-        </button>
-      </div>
-
-      <div class="ref-panels">
-        <div class="ref-content" id="ref-academic" hidden>
-          <h3>Reflection — Industry Talk &amp; Academic Writing (Dr. Zahari Othman)</h3>
-          <p>
-            For the academic writing report based on Dr. Zahari Othman's industry talk, I individually synthesised the 
-          main engineering takeaways, structured the document clearly, and organised my work process through an 
-          independent activity log. Engaging with industry perspectives helped me connect theoretical data engineering 
-          principles with practical communication standards, showing how clear technical writing, accurate attribution,
-          and structured reasoning are essential when translating complex computing concepts for academic and 
-          professional audiences (supporting CLO1 and CLO3). A key challenge was condensing broad industry insights 
-          into a concise, well-evidenced report without losing technical depth, so I focused on logical sectioning 
-          and clear linkage to course concepts. If I revise this artifact next, I would incorporate a brief visual
-          summary diagram mapping the speaker's industry workflow insights directly to the data engineering lifecycle.
-          </p>
+      <div class="ref-list" role="region" aria-label="Artifact reflections">
+        <div class="ref-row-item">
+          <button type="button" class="ref-row-btn" data-ref="academic" aria-expanded="false" aria-controls="ref-academic">
+            <span class="ref-arrow" aria-hidden="true">▷</span>
+            <span class="ref-row-label">1. Academic Writing</span>
+          </button>
+          <div class="ref-content" id="ref-academic" hidden>
+            <h3>Reflection — Industry Talk &amp; Academic Writing (Dr. Zahari Othman)</h3>
+            <p>
+              For the academic writing report based on Dr. Zahari Othman's industry talk, I individually synthesised 
+              the main engineering takeaways, structured the document clearly, and organised my work process through 
+              an independent activity log. Engaging with industry perspectives helped me connect theoretical 
+              data engineering principles with practical communication standards, showing how clear technical 
+              writing, accurate attribution, and structured reasoning are essential when translating complex c
+              omputing concepts for academic and professional audiences (supporting CLO1 and CLO3). A key challenge 
+              was condensing broad industry insights into a concise, well-evidenced report without losing technical 
+              depth, so I focused on logical sectioning and clear linkage to course concepts. If I revise this 
+              artifact next, I would incorporate a brief visual summary diagram mapping the speaker's industry 
+              workflow insights directly to the data engineering lifecycle.
+            </p>
+          </div>
         </div>
 
-        <div class="ref-content" id="ref-flu" hidden>
-          <h3>Reflection — Google Flu Trends (S02-G7)</h3>
-          <p>
-          For the Google Flu Trends assignment, I contributed to the Transformation and Serving stages of the 
-          data engineering lifecycle by developing visual slides, preparing script explanations, and organising 
-          progress tracking so the workflow could be explained clearly to our audience. Working on query filtering 
-          at scale, regression-based signal estimation, and serving outputs alongside the 2013 data drift lesson 
-          helped me apply systems thinking and lifecycle concepts, showing how raw search signals require careful 
-          validation, privacy protection, and transformation before they can reliably inform public health decisions 
-          (supporting CLO1 and CLO2). A key challenge was deciding how to keep technical stages accurate without 
-          overwhelming viewers with jargon, so I prioritised clear stage boundaries and concrete examples of why 
-          signal drift degrades predictions over time. If I revise this artifact next, I would add a clearer visual 
-          comparison showing how early data quality and drift checks prevent flawed downstream outputs.
-          </p>
+        <div class="ref-row-item">
+          <button type="button" class="ref-row-btn" data-ref="flu" aria-expanded="false" aria-controls="ref-flu">
+            <span class="ref-arrow" aria-hidden="true">▷</span>
+            <span class="ref-row-label">2. Flu Trends</span>
+          </button>
+          <div class="ref-content" id="ref-flu" hidden>
+            <h3>Reflection — Google Flu Trends (S02-G7)</h3>
+            <p>
+              For the Google Flu Trends assignment, I contributed to the Transformation and Serving stages of the 
+              data engineering lifecycle by developing visual slides, preparing script explanations, and organising 
+              progress tracking so the workflow could be explained clearly to our audience. Working on query filtering 
+              at scale, regression-based signal estimation, and serving outputs alongside the 2013 data drift 
+              lesson helped me apply systems thinking and lifecycle concepts, showing how raw search signals require 
+              careful validation, privacy protection, and transformation before they can reliably inform public 
+              health decisions (supporting CLO1 and CLO2). A key challenge was deciding how to keep technical 
+              stages accurate without overwhelming viewers with jargon, so I prioritised clear stage boundaries 
+              and concrete examples of why signal drift degrades predictions over time. If I revise this artifact 
+              next, I would add a clearer visual comparison showing how early data quality and drift checks prevent 
+              flawed downstream outputs.
+            </p>
+          </div>
         </div>
 
-        <div class="ref-content" id="ref-retail360" hidden>
-          <h3>Reflection — Retail360 Consulting Proposal</h3>
-          <p>
-          For the Retail360 consulting proposal and timeline plan, I contributed to framing business 
-          requirements, structuring the proposed analytics solution, and aligning project milestones with 
-          deliverable dependencies. Translating ambiguous retail operational challenges into a phased data 
-          engineering and analytics plan strengthened my ability to evaluate architectural trade-offs, data 
-          governance needs, and stakeholder communication in a consulting setting (supporting CLO2 and CLO3). 
-          A key challenge was balancing technical scope against realistic delivery timelines, which I 
-          addressed by breaking work into clear, verifiable phases with defined outputs. If I revise this 
-          artifact next, I would include explicit risk-mitigation checkpoints for data integration delays and 
-          schema inconsistencies.
-          </p>
+        <div class="ref-row-item">
+          <button type="button" class="ref-row-btn" data-ref="retail360" aria-expanded="false" aria-controls="ref-retail360">
+            <span class="ref-arrow" aria-hidden="true">▷</span>
+            <span class="ref-row-label">3. Retail360</span>
+          </button>
+          <div class="ref-content" id="ref-retail360" hidden>
+            <h3>Reflection — Retail360 Consulting Proposal</h3>
+            <p>
+              Put your Retail360 reflection here — how you framed business needs into a practical data engineering 
+              and analytics plan, sequenced milestones, and balanced scope against realistic delivery constraints.
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -337,27 +338,20 @@
       });
     }
 
-    // 3. Minimalist Reflections Toggle (#reflections)
-    const refBtns = document.querySelectorAll('#reflections .ref-tab-btn');
-    const refContents = document.querySelectorAll('#reflections .ref-content');
+    // 3. Vertical List Reflections Toggle (#reflections)
+    const refBtns = document.querySelectorAll('#reflections .ref-row-btn');
 
-    if (refBtns.length && refContents.length) {
+    if (refBtns.length) {
       refBtns.forEach((btn) => {
         btn.addEventListener('click', () => {
           const key = btn.dataset.ref;
           const targetPanel = document.getElementById('ref-' + key);
-          const isAlreadyOpen =
-            btn.classList.contains('active') && targetPanel && !targetPanel.hidden;
+          if (!targetPanel) return;
 
-          refBtns.forEach((b) => b.classList.remove('active'));
-          refContents.forEach((panel) => {
-            panel.hidden = true;
-          });
-
-          if (!isAlreadyOpen && targetPanel) {
-            btn.classList.add('active');
-            targetPanel.hidden = false;
-          }
+          const willOpen = targetPanel.hidden;
+          targetPanel.hidden = !willOpen;
+          btn.classList.toggle('open', willOpen);
+          btn.setAttribute('aria-expanded', String(willOpen));
         });
       });
     }
