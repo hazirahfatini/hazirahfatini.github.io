@@ -182,15 +182,22 @@
       <div class="sec-header">
         <span class="sec-badge">D</span>
         <div>
-          <h2>Reflection on Artifacts</h2>
-          <p>Connected reflections covering contribution, learning, decisions/challenges, CLO links, 
-            and improvements.</p>
+          <h2>Reflections on Artifacts</h2>
+          <p>Select a topic below to read the reflection. Click again or switch tabs to keep the view clean.</p>
         </div>
       </div>
 
-      <details class="ref-item" open>
-        <summary>Reflection 1 · Industry Talk &amp; Academic Writing — Dr. Zahari Othman (CLO1 &amp; CLO3)</summary>
-        <p>For the academic writing report based on Dr. Zahari Othman's industry talk, I individually synthesised the 
+      <div class="ref-tabs" role="tablist" aria-label="Artifact reflections">
+        <button type="button" class="ref-tab-btn" data-ref="academic">Academic Writing</button>
+        <button type="button" class="ref-tab-btn" data-ref="flu">Google Flu Trends</button>
+        <button type="button" class="ref-tab-btn" data-ref="retail360">Retail360</button>
+      </div>
+
+      <div class="ref-panels">
+        <div class="ref-content" id="ref-academic" hidden>
+          <h3>Reflection — Industry Talk &amp; Academic Writing (Dr. Zahari Othman)</h3>
+          <p>
+            For the academic writing report based on Dr. Zahari Othman's industry talk, I individually synthesised the 
           main engineering takeaways, structured the document clearly, and organised my work process through an 
           independent activity log. Engaging with industry perspectives helped me connect theoretical data engineering 
           principles with practical communication standards, showing how clear technical writing, accurate attribution,
@@ -198,12 +205,14 @@
           professional audiences (supporting CLO1 and CLO3). A key challenge was condensing broad industry insights 
           into a concise, well-evidenced report without losing technical depth, so I focused on logical sectioning 
           and clear linkage to course concepts. If I revise this artifact next, I would incorporate a brief visual
-          summary diagram mapping the speaker's industry workflow insights directly to the data engineering lifecycle.</p>
-      </details>
+          summary diagram mapping the speaker's industry workflow insights directly to the data engineering lifecycle.
+          </p>
+        </div>
 
-      <details class="ref-item" open>
-        <summary>Reflection 2 · Google Flu Trends Lifecycle Video (CLO1 &amp; CLO2)</summary>
-        <p>For the Google Flu Trends assignment, I contributed to the Transformation and Serving stages of the 
+        <div class="ref-content" id="ref-flu" hidden>
+          <h3>Reflection — Google Flu Trends (S02-G7)</h3>
+          <p>
+          For the Google Flu Trends assignment, I contributed to the Transformation and Serving stages of the 
           data engineering lifecycle by developing visual slides, preparing script explanations, and organising 
           progress tracking so the workflow could be explained clearly to our audience. Working on query filtering 
           at scale, regression-based signal estimation, and serving outputs alongside the 2013 data drift lesson 
@@ -212,12 +221,14 @@
           (supporting CLO1 and CLO2). A key challenge was deciding how to keep technical stages accurate without 
           overwhelming viewers with jargon, so I prioritised clear stage boundaries and concrete examples of why 
           signal drift degrades predictions over time. If I revise this artifact next, I would add a clearer visual 
-          comparison showing how early data quality and drift checks prevent flawed downstream outputs.</p>
-      </details>
+          comparison showing how early data quality and drift checks prevent flawed downstream outputs.
+          </p>
+        </div>
 
-      <details class="ref-item" open>
-        <summary>Reflection 3 · Retail360 Consulting Proposal &amp; Plan (CLO2 &amp; CLO3)</summary>
-        <p>For the Retail360 consulting proposal and timeline plan, I contributed to framing business 
+        <div class="ref-content" id="ref-retail360" hidden>
+          <h3>Reflection — Retail360 Consulting Proposal</h3>
+          <p>
+          For the Retail360 consulting proposal and timeline plan, I contributed to framing business 
           requirements, structuring the proposed analytics solution, and aligning project milestones with 
           deliverable dependencies. Translating ambiguous retail operational challenges into a phased data 
           engineering and analytics plan strengthened my ability to evaluate architectural trade-offs, data 
@@ -225,10 +236,12 @@
           A key challenge was balancing technical scope against realistic delivery timelines, which I 
           addressed by breaking work into clear, verifiable phases with defined outputs. If I revise this 
           artifact next, I would include explicit risk-mitigation checkpoints for data integration delays and 
-          schema inconsistencies.</p>
-      </details>
+          schema inconsistencies.
+          </p>
+        </div>
+      </div>
     </section>
-
+   
     <!-- E. COURSE LEARNING SUMMARY -->
     <section id="summary" class="panel">
       <div class="sec-header">
@@ -267,45 +280,81 @@
     </div>
   </footer>
 
- <script>
+<script>
   (function () {
-    // Filter Bahagian B: Learning Journey
+    // 1. Filter Bahagian B: Learning Journey (#journey)
     const themeBtns = document.querySelectorAll('#journey .filter-btn, #journey .theme-btn');
     const themeCards = document.querySelectorAll('#journey .mini-card, #journey article');
 
-    themeBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const target = (btn.dataset.theme || btn.textContent || 'ALL').trim().toLowerCase();
+    if (themeBtns.length && themeCards.length) {
+      themeBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = (btn.dataset.theme || btn.textContent || 'ALL').trim().toLowerCase();
 
-        themeBtns.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
+          themeBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
 
-        themeCards.forEach((card) => {
-          const title = (card.dataset.theme || card.querySelector('h3')?.textContent || '').trim().toLowerCase();
-          const show = target === 'all' || target === 'all themes' || title === target;
-          card.style.display = show ? '' : 'none';
+          themeCards.forEach((card) => {
+            const title = (
+              card.dataset.theme ||
+              card.querySelector('h3')?.textContent ||
+              ''
+            )
+              .trim()
+              .toLowerCase();
+
+            const show = target === 'all' || target === 'all themes' || title === target;
+            card.style.display = show ? '' : 'none';
+          });
         });
       });
-    });
+    }
 
-    // Filter Bahagian C: Selected Work & Evidence
+    // 2. Filter Bahagian C: Selected Work & Evidence (#work)
     const filterButtons = document.querySelectorAll('#work .filter-btn');
     const workCards = document.querySelectorAll('#work .work-card');
 
-    filterButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const selected = (btn.dataset.filter || 'ALL').trim().toUpperCase();
+    if (filterButtons.length && workCards.length) {
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selected = (btn.dataset.filter || 'ALL').trim().toUpperCase();
 
-        filterButtons.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
+          filterButtons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
 
-        workCards.forEach((card) => {
-          const clos = (card.dataset.clos || '').toUpperCase();
-          const show = selected === 'ALL' || clos.includes(selected);
-          card.style.display = show ? '' : 'none';
+          workCards.forEach((card) => {
+            const clos = (card.dataset.clos || '').toUpperCase();
+            const show = selected === 'ALL' || clos.includes(selected);
+            card.style.display = show ? '' : 'none';
+          });
         });
       });
-    });
+    }
+
+    // 3. Minimalist Reflections Toggle (#reflections)
+    const refBtns = document.querySelectorAll('#reflections .ref-tab-btn');
+    const refContents = document.querySelectorAll('#reflections .ref-content');
+
+    if (refBtns.length && refContents.length) {
+      refBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.ref;
+          const targetPanel = document.getElementById('ref-' + key);
+          const isAlreadyOpen =
+            btn.classList.contains('active') && targetPanel && !targetPanel.hidden;
+
+          refBtns.forEach((b) => b.classList.remove('active'));
+          refContents.forEach((panel) => {
+            panel.hidden = true;
+          });
+
+          if (!isAlreadyOpen && targetPanel) {
+            btn.classList.add('active');
+            targetPanel.hidden = false;
+          }
+        });
+      });
+    }
   })();
 </script>
 </body>
