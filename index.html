@@ -258,40 +258,27 @@
   </footer>
 
   <script>
-    // CLO filter for Selected Work
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const workCards = document.querySelectorAll('.work-card');
+  (function () {
+    const filterButtons = document.querySelectorAll('#work .filter-btn');
+    const workCards = document.querySelectorAll('#work .work-card');
+
+    if (!filterButtons.length || !workCards.length) return;
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
+        const selected = (btn.dataset.filter || 'ALL').trim().toUpperCase();
+
         filterButtons.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-        const selected = btn.dataset.clo;
 
         workCards.forEach((card) => {
-          const clos = card.dataset.clos.split(' ');
-          card.style.display = selected === 'ALL' || clos.includes(selected) ? 'block' : 'none';
+          const clos = (card.dataset.clos || '').toUpperCase();
+          const show = selected === 'ALL' || clos.includes(selected);
+          card.style.display = show ? '' : 'none';
         });
       });
     });
-
-    // Theme highlight for Learning Journey
-    const themeButtons = document.querySelectorAll('.theme-btn');
-    const themeCards = document.querySelectorAll('.mini-card');
-
-    themeButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        themeButtons.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        const theme = btn.dataset.theme;
-
-        themeCards.forEach((card) => {
-          const isMatch = theme === 'all' || card.dataset.theme === theme;
-          card.classList.toggle('dimmed', !isMatch);
-          card.classList.toggle('highlighted', theme !== 'all' && isMatch);
-        });
-      });
-    });
-  </script>
+  })();
+</script>
 </body>
 </html>
