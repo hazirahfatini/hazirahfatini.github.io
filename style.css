@@ -153,10 +153,11 @@ main.container {
 }
 
 .profile-avatar {
-  width: 132px;
-  height: 132px;
+  width: 140px;
+  height: 156px;
   border-radius: 18px;
   object-fit: cover;
+  object-position: center top;
   border: 2px solid #dbeafe;
   flex-shrink: 0;
 }
