@@ -680,6 +680,61 @@ main {
   display: block;
 }
 
+  /* Pill buttons & compact thumbnail gallery */
+.evidence-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.5px solid #93c5fd;
+  background-color: #f8fbff;
+  color: #1d4ed8;
+  font-weight: 600;
+  font-size: 0.88rem;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-pill:hover {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+}
+
+.evidence-gallery {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+  max-width: 380px !important;
+  margin-top: 8px !important;
+}
+
+.thumb-item {
+  display: block !important;
+  width: 100% !important;
+  aspect-ratio: 16 / 10 !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  border: 1px solid #dbeafe !important;
+}
+
+.evidence-gallery img,
+.thumb-item img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 140px !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
   .work-head {
     flex-direction: column;
   }
