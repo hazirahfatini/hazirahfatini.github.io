@@ -656,6 +656,30 @@ main {
     grid-template-columns: 1fr;
   }
 
+  /* Evidence mini-gallery for Assignment cards */
+.evidence-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 420px;
+  margin-top: 12px;
+}
+
+.thumb-item {
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  aspect-ratio: 16 / 10;
+}
+
+.thumb-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
   .work-head {
     flex-direction: column;
   }
