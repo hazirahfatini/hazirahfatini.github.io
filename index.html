@@ -72,27 +72,39 @@
       <div class="grid-2">
         <article class="mini-card" data-theme="foundations">
           <h3>Foundations</h3>
-          <p>Computing concepts and digital tools that support structured data workflows. <em>[Add your note]</em></p>
+          <p>Computing concepts and digital tools that support structured data workflows. <em>Applied structured version 
+            control using GitHub repositories and project boards to manage coursework, documentation, and individual 
+            progress logs.</em></p>
         </article>
         <article class="mini-card" data-theme="landscape">
           <h3>Landscape</h3>
-          <p>How data engineering sits across analytics, data science, and business operations. <em>[Add your note]</em></p>
+          <p>How data engineering sits across analytics, data science, and business operations. <em>Distinguished how 
+            data engineering pipelines enable downstream business intelligence and predictive analytics across 
+            real-world case studies.</em></p>
         </article>
         <article class="mini-card" data-theme="ecosystem">
           <h3>Ecosystem</h3>
-          <p>Roles, stakeholders, collaboration, and tools across real-world data teams. <em>[Add your note]</em></p>
+          <p>Roles, stakeholders, collaboration, and tools across real-world data teams. <em>Collaborated across team roles using shared 
+            GitHub boards while maintaining an independent individual activity log to separate group deliverables 
+            from personal learning.</em></p>
         </article>
         <article class="mini-card" data-theme="lifecycle">
           <h3>Lifecycle</h3>
-          <p>Ingestion, storage, transformation, validation, and serving data reliably. <em>[Add your note]</em></p>
+          <p>Ingestion, storage, transformation, validation, and serving data reliably. <em>Analysed ingestion, transformation, 
+            and serving stages in the Google Flu Trends case study, seeing firsthand how upstream data quality 
+            affects final outputs.</em></p>
         </article>
         <article class="mini-card" data-theme="responsibility">
           <h3>Responsibility</h3>
-          <p>Governance, privacy, data accuracy, and ethical choices throughout delivery. <em>[Add your note]</em></p>
+          <p>Governance, privacy, data accuracy, and ethical choices throughout delivery. <em>Evaluated data drift risks in Google Flu 
+            Trends and applied privacy, proper citation, and academic integrity standards in technical writing and portfolio 
+            publishing.</em></p>
         </article>
         <article class="mini-card" data-theme="innovation">
           <h3>Innovation</h3>
-          <p>Modern practices, structured problem framing, and consulting design thinking. <em>[Add your note]</em></p>
+          <p>Modern practices, structured problem framing, and consulting design thinking. <em>Applied 
+            structured requirement framing and consulting design thinking when scoping the Retail360 analytics 
+            proposal and timeline.</em></p>
         </article>
       </div>
     </section>
@@ -107,122 +119,104 @@
         </div>
       </div>
 
-      <div class="filter-bar">
-        <button class="filter-btn active" data-clo="ALL" type="button">All Work</button>
-        <button class="filter-btn" data-clo="CLO1" type="button">CLO1 · Explain</button>
-        <button class="filter-btn" data-clo="CLO2" type="button">CLO2 · Construct</button>
-        <button class="filter-btn" data-clo="CLO3" type="button">CLO3 · Develop</button>
+      <div class="filter-bar" role="group" aria-label="Filter artifacts by CLO">
+        <button type="button" class="filter-btn active" data-filter="ALL">All Work</button>
+        <button type="button" class="filter-btn" data-filter="CLO1">CLO1 · Explain</button>
+        <button type="button" class="filter-btn" data-filter="CLO2">CLO2 · Construct</button>
+        <button type="button" class="filter-btn" data-filter="CLO3">CLO3 · Develop</button>
       </div>
 
-        <article class="artifact-card" data-clos="CLO1 CLO3">
-          <div class="artifact-top">
+      <div class="stack">
+        <article class="work-card" data-clos="CLO1 CLO3">
+          <div class="work-head">
             <h3>Industry Talk &amp; Academic Writing — Dr. Zahari Othman</h3>
             <span class="clo-chip">CLO1 · CLO3</span>
           </div>
-          <p>
-            <strong>Focus &amp; Contribution:</strong> Academic writing insights from Dr. Zahari Othman's talk,
-            structured note-taking/summary, and how clear scholarly/technical writing supports responsible
-            communication in computing and data engineering work.
-          </p>
-          <p class="evidence-links">
-            <strong>Evidence:</strong>
-            <a href="artifacts/academic-writing.pdf" target="_blank" rel="noopener noreferrer">Academic Writing Notes / File</a>
-          </p>
+          <p><strong>My Contribution:</strong> Synthesised academic writing takeaways from Dr. Zahari Othman's 
+            talk, structured the report clearly, and tracked the process via an independent activity log.</p>
+          <div class="work-links">
+            <a href="artifacts/academic-writing.pdf" target="_blank" rel="noopener noreferrer">Academic Writing PDF</a>
+          </div>
         </article>
-      </div> <!-- penutup div.stack -->
-    </section> <!-- penutup section#work -->
 
-      <div class="stack">
         <article class="work-card" data-clos="CLO1 CLO2">
           <div class="work-head">
             <h3>Google Flu Trends — Data Engineering Lifecycle Video (S02-G7)</h3>
             <span class="clo-chip">CLO1 · CLO2</span>
           </div>
-          <p>
-            <strong>My Contribution:</strong> Focused on Transformation &amp; Serving (query filtering at scale,
-            regression signal estimation, serving outputs, and 2013 drift lessons), slides, script, and GitHub tracking.
-          </p>
-          <p class="work-links">
-            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment1" target="_blank" rel="noopener noreferrer">Repo 1</a> ·
-            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment2" target="_blank" rel="noopener noreferrer">Repo 2</a> ·
-            <a href="https://youtu.be/HJHXenDgu6o" target="_blank" rel="noopener noreferrer">Video / Slides</a>
-          </p>
-        </article>
-
-        <article class="work-card" data-clos="CLO1 CLO2 CLO3">
-          <div class="work-head">
-            <h3>Retail360 — Analytics Engineering Consulting Proposal (12-Week Plan)</h3>
-            <span class="clo-chip">CLO1 · CLO2 · CLO3</span>
+          <p><strong>My Contribution:</strong> Focused on Transformation &amp; Serving (query filtering at 
+            scale, regression signal estimation, serving outputs, and 2013 drift lessons), slides, script, 
+            and GitHub tracking.</p>
+          <div class="work-links">
+            <a href="#REPLACE-REPO-1" target="_blank" rel="noopener noreferrer">Repo 1</a> ·
+            <a href="#REPLACE-REPO-2" target="_blank" rel="noopener noreferrer">Repo 2</a> ·
+            <a href="#REPLACE-VIDEO-SLIDES" target="_blank" rel="noopener noreferrer">Video / Slides</a>
           </div>
-          <p>
-            <strong>My Contribution:</strong> Problem framing for 10 Klang Valley stores, client clarifying questions,
-            assumptions, non-coding solution rationale, and 12-week execution timeline.
-          </p>
-          <p class="work-links">
-            <a href="[Link to Proposal Slides or Notes]" target="_blank" rel="noopener noreferrer">Proposal Deck / Notes</a>
-          </p>
         </article>
 
         <article class="work-card" data-clos="CLO2 CLO3">
           <div class="work-head">
-            <h3>[Additional Artifact: Figma / Industry Talk / Industry Visit / Data Acquisition]</h3>
+            <h3>Retail360 — Consulting Proposal &amp; Plan</h3>
             <span class="clo-chip">CLO2 · CLO3</span>
           </div>
-          <p>
-            <strong>My Contribution:</strong> [Summarise what you produced, key insights/prototype, and your individual role.]
-          </p>
-          <p class="work-links">
-            <a href="[Link to Artifact / File]" target="_blank" rel="noopener noreferrer">View Evidence</a>
-          </p>
+          <p><strong>My Contribution:</strong> Framed business requirements, structured the phased 
+            data engineering and analytics solution, and aligned project milestones with deliverable 
+            dependencies.</p>
+          <div class="work-links">
+            <a href="#REPLACE-RETAIL360-LINK" target="_blank" rel="noopener noreferrer">Proposal / Evidence</a>
+          </div>
         </article>
       </div>
     </section>
-
     <!-- D. REFLECTION ON ARTIFACTS -->
     <section id="reflections" class="panel">
       <div class="sec-header">
         <span class="sec-badge">D</span>
         <div>
           <h2>Reflection on Artifacts</h2>
-          <p>Connected reflections covering contribution, learning, decisions/challenges, CLO links, and improvements.</p>
+          <p>Connected reflections covering contribution, learning, decisions/challenges, CLO links, 
+            and improvements.</p>
         </div>
       </div>
 
-      <details class="ref-item">
-        <summary>Reflection · Academic Writing Talk (Dr. Zahari Othman)</summary>
-        <p>
-          Attending Dr. Zahari Othman's talk on academic writing helped me see why clear structure,
-          proper attribution, and precise arguments matter just as much as technical work in computing
-          and data engineering (supporting <strong>CLO1</strong> and <strong>CLO3</strong>). A practical
-          challenge was turning broad talk points into concise, accurate academic notes without losing
-          nuance or copying phrasing directly. Going forward, I want to apply stronger outlining and
-          source tracking habits across my technical reports and e-portfolio reflections.
-        </p>
+      <details class="ref-item" open>
+        <summary>Reflection 1 · Industry Talk &amp; Academic Writing — Dr. Zahari Othman (CLO1 &amp; CLO3)</summary>
+        <p>For the academic writing report based on Dr. Zahari Othman's industry talk, I individually synthesised the 
+          main engineering takeaways, structured the document clearly, and organised my work process through an 
+          independent activity log. Engaging with industry perspectives helped me connect theoretical data engineering 
+          principles with practical communication standards, showing how clear technical writing, accurate attribution,
+          and structured reasoning are essential when translating complex computing concepts for academic and 
+          professional audiences (supporting CLO1 and CLO3). A key challenge was condensing broad industry insights 
+          into a concise, well-evidenced report without losing technical depth, so I focused on logical sectioning 
+          and clear linkage to course concepts. If I revise this artifact next, I would incorporate a brief visual
+          summary diagram mapping the speaker's industry workflow insights directly to the data engineering lifecycle.</p>
       </details>
-    </section> <!-- penutup section#reflections -->
 
       <details class="ref-item" open>
-        <summary>Reflection 1 · Google Flu Trends Lifecycle Video (CLO1 &amp; CLO2)</summary>
-        <p>
-         For the Google Flu Trends assignment, I contributed to the Transformation and Serving stages of the data engineering lifecycle 
-          by developing visual slides, preparing script explanations, and organising progress tracking so the workflow 
-          could be explained clearly to our audience. Working on query filtering at scale, regression-based signal 
-          estimation, and serving outputs alongside the 2013 data drift lesson helped me apply systems thinking and 
-          lifecycle concepts, showing how raw search signals require careful validation, privacy protection, and 
-          transformation before they can reliably inform public health decisions (supporting CLO1 and CLO2). A key 
-          challenge was deciding how to keep technical stages accurate without overwhelming viewers with jargon, so 
-          I prioritised clear stage boundaries and concrete examples of why signal drift degrades predictions over time. 
-          If I revise this artifact next, I would add a clearer visual comparison showing how early data quality and 
-          drift checks prevent flawed downstream outputs.
-        </p>
+        <summary>Reflection 2 · Google Flu Trends Lifecycle Video (CLO1 &amp; CLO2)</summary>
+        <p>For the Google Flu Trends assignment, I contributed to the Transformation and Serving stages of the 
+          data engineering lifecycle by developing visual slides, preparing script explanations, and organising 
+          progress tracking so the workflow could be explained clearly to our audience. Working on query filtering 
+          at scale, regression-based signal estimation, and serving outputs alongside the 2013 data drift lesson 
+          helped me apply systems thinking and lifecycle concepts, showing how raw search signals require careful 
+          validation, privacy protection, and transformation before they can reliably inform public health decisions 
+          (supporting CLO1 and CLO2). A key challenge was deciding how to keep technical stages accurate without 
+          overwhelming viewers with jargon, so I prioritised clear stage boundaries and concrete examples of why 
+          signal drift degrades predictions over time. If I revise this artifact next, I would add a clearer visual 
+          comparison showing how early data quality and drift checks prevent flawed downstream outputs.</p>
       </details>
 
-      <details class="ref-item">
-        <summary>Reflection 2 · Retail360 Proposal &amp; Other Selected Artifacts (CLO1–CLO3)</summary>
-        <p>
-          [Write your connected reflection for Retail360 and your other selected artifacts: contribution,
-          lifecycle/ecosystem concepts applied, key trade-offs or challenges, CLO mapping, and future improvements.]
-        </p>
+      <details class="ref-item" open>
+        <summary>Reflection 3 · Retail360 Consulting Proposal &amp; Plan (CLO2 &amp; CLO3)</summary>
+        <p>For the Retail360 consulting proposal and timeline plan, I contributed to framing business 
+          requirements, structuring the proposed analytics solution, and aligning project milestones with 
+          deliverable dependencies. Translating ambiguous retail operational challenges into a phased data 
+          engineering and analytics plan strengthened my ability to evaluate architectural trade-offs, data 
+          governance needs, and stakeholder communication in a consulting setting (supporting CLO2 and CLO3). 
+          A key challenge was balancing technical scope against realistic delivery timelines, which I 
+          addressed by breaking work into clear, verifiable phases with defined outputs. If I revise this 
+          artifact next, I would include explicit risk-mitigation checkpoints for data integration delays and 
+          schema inconsistencies.</p>
       </details>
     </section>
 
