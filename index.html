@@ -29,22 +29,32 @@
 
   <main class="container">
     <!-- A. HOME AND PROFESSIONAL PROFILE -->
-    <section id="profile" class="panel profile-panel">
-      <img src="images/pfp.jpg" alt="Nur Hazirah Fatini profile photo" class="avatar" />
-      <div class="profile-body">
-        <span class="pill">Computing Student · Data Engineering Interest</span>
-        <h1>Nur Hazirah Fatini</h1>
-        <p class="subtitle">Bachelor in Computer Science (Data Engineering) · UTM Faculty of Computing</p>
-        <p>
-          I am a UTM computing student interested in data engineering and turning messy data into clear, dependable insights for decision-making. SCST1133 has shaped how I look at data lifecycles, trade-offs, and responsibility in real-world projects. I use this e-portfolio to track my selected work, reflections, and progress throughout the course.
-        </p>
-        <div class="tag-row">
-          <span class="tag">Skills: Data Engineering Lifecycle, Transformation &amp; Serving, Git &amp; GitHub (Repos &amp; Project Boards), Consulting Proposal &amp; Timeline Planning,</span>
-          <span class="tag">Focus: Data Quality &amp; Drift Awareness, Requirement Framing, Decision-Oriented Reporting</span>
-        </div>
-        <div class="cta-row">
-          <a href="https://github.com/hazirahfatini" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Profile</a>
-          <a href="https://www.linkedin.com/in/hazirah-fatini-635b99445/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn </a>
+   <section id="profile" class="panel">
+      <div class="profile-hero">
+        <img src="images/pfp.jpg" alt="Nur Hazirah Fatini" class="profile-avatar" />
+
+        <div class="profile-body">
+          <span class="profile-kicker">Computing Student · Data Engineering Interest</span>
+          <h1>Nur Hazirah Fatini</h1>
+          <p class="profile-degree">Bachelor in Computer Science (Data Engineering) · UTM Faculty of Computing</p>
+          <p class="profile-bio">
+            I am a UTM computing student interested in data engineering and turning messy data into clear, dependable insights for decision-making. SCST1133 has shaped how I look at data lifecycles, trade-offs, and responsibility in real-world projects. I use this e-portfolio to track my selected work, reflections, and progress throughout the course.
+          </p>
+
+          <div class="profile-tags">
+            <span class="skill-pill">Data Engineering Lifecycle</span>
+            <span class="skill-pill">Transformation &amp; Serving</span>
+            <span class="skill-pill">Git &amp; GitHub (Repos &amp; Project Boards)</span>
+            <span class="skill-pill">Consulting Proposal &amp; Timeline Planning</span>
+            <span class="skill-pill">Data Quality &amp; Drift Awareness</span>
+            <span class="skill-pill">Requirement Framing</span>
+            <span class="skill-pill">Decision-Oriented Reporting</span>
+          </div>
+
+          <div class="profile-actions">
+            <a href="https://github.com/hazirahfatini" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="secondary-btn">LinkedIn</a>
+          </div>
         </div>
       </div>
     </section>
@@ -257,12 +267,30 @@
     </div>
   </footer>
 
-  <script>
+ <script>
   (function () {
+    // Filter Bahagian B: Learning Journey
+    const themeBtns = document.querySelectorAll('#journey .filter-btn, #journey .theme-btn');
+    const themeCards = document.querySelectorAll('#journey .mini-card, #journey article');
+
+    themeBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = (btn.dataset.theme || btn.textContent || 'ALL').trim().toLowerCase();
+
+        themeBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        themeCards.forEach((card) => {
+          const title = (card.dataset.theme || card.querySelector('h3')?.textContent || '').trim().toLowerCase();
+          const show = target === 'all' || target === 'all themes' || title === target;
+          card.style.display = show ? '' : 'none';
+        });
+      });
+    });
+
+    // Filter Bahagian C: Selected Work & Evidence
     const filterButtons = document.querySelectorAll('#work .filter-btn');
     const workCards = document.querySelectorAll('#work .work-card');
-
-    if (!filterButtons.length || !workCards.length) return;
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
