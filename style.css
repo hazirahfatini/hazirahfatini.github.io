@@ -266,26 +266,30 @@ main.container {
   gap: 12px;
 }
 
-.profile-actions a {
-  display: inline-flex;
+.profile-actions a,
+.profile-actions a.secondary-btn {
+  display: inline-flex !important;
   align-items: center;
   justify-content: center;
   text-decoration: none !important;
-  background: var(--pink-rose) !important;
+  background: #BAD6DA !important;
   color: var(--ink-dark) !important;
   font-size: 0.9rem;
   font-weight: 600;
   padding: 9px 18px;
   border-radius: 12px;
-  border: 1.5px solid #e57a94 !important;
-  box-shadow: 0 5px 14px rgba(247, 145, 169, 0.35);
+  border: 1.5px solid #8fb8be !important;
+  box-shadow: 0 4px 12px rgba(21, 26, 34, 0.08) !important;
   transition: all 0.2s ease;
 }
 
-.profile-actions a:hover {
-  background: var(--yellow-warm) !important;
-  border-color: var(--lime-olive) !important;
+.profile-actions a:hover,
+.profile-actions a.secondary-btn:hover {
+  background: #F791A9 !important;
+  border-color: #e57a94 !important;
+  color: var(--ink-dark) !important;
   transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(247, 145, 169, 0.4) !important;
 }
 
 .profile-actions a.secondary-btn {
