@@ -73,24 +73,52 @@ body {
   color: #0f172a;
 }
 
+/* Bekas utama (Bubble Capsule) untuk semua tab */
 .nav-links {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
+  padding: 6px;
+  background: #f4f7fe; /* Biru cair lembut ikut tema laman */
+  border: 1px solid #dbe4ff;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(29, 78, 216, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
+/* Setiap item tab di dalam bubble */
 .nav-links a {
-  padding: 6px 10px;
-  border-radius: 8px;
-  font-size: 0.88rem;
-  font-weight: 500;
-  color: #334155;
   text-decoration: none;
+  color: #334155;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 7px 15px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
 }
 
+/* Efek timbul bila hover */
 .nav-links a:hover {
-  background-color: #eff6ff;
-  color: #1d4ed8;
+  background: #ffffff;
+  color: #1d4ed8; /* Biru diraja macam butang GitHub Profile */
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(29, 78, 216, 0.12);
+}
+
+/* Gaya khas bila tab aktif (Pilihan: tambah class="active" pada tab semasa) */
+.nav-links a.active {
+  background: #1d4ed8;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+}
+
+/* Supaya kekal kemas pada skrin telefon */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 18px;
+  }
 }
 
 /* =========================================
