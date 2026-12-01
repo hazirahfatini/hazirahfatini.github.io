@@ -662,4 +662,11 @@ main.container {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  .profile-subnote {
+  margin: 0 0 8px !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  color: var(--ink-muted) !important;
+}
 }
