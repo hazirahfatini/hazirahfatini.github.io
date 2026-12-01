@@ -4,633 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SCST1133 E-Portfolio · Nur Hazirah Fatini</title>
-
-  <style>
-    :root {
-      --pink-soft: #FFDBDF;
-      --pink-rose: #F791A9;
-      --yellow-warm: #FFE797;
-      --lime-olive: #DDDD7B;
-      --blue-icy: #E0F2F4;
-      --blue-slate: #BAD6DA;
-      --ink-dark: #151a22;
-      --ink-body: #27323f;
-      --ink-muted: #556270;
-      --surface: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      overflow-x: clip;
-    }
-
-    body {
-      margin: 0 !important;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
-      color: var(--ink-body) !important;
-      line-height: 1.6 !important;
-      min-height: 100vh;
-      overflow-x: clip !important;
-      background-color: var(--blue-icy) !important;
-      background-image:
-        radial-gradient(circle at 8% 12%, var(--pink-soft) 0%, transparent 42%),
-        radial-gradient(circle at 92% 16%, var(--yellow-warm) 0%, transparent 40%),
-        radial-gradient(circle at 85% 90%, rgba(186, 214, 218, 0.75) 0%, transparent 45%) !important;
-    }
-
-    .container {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Topbar & Bubble Nav */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1.5px solid var(--blue-slate);
-    }
-
-    .nav-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding-top: 12px;
-      padding-bottom: 12px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .fc-logo {
-      height: 38px !important;
-      width: auto !important;
-      max-width: 96px !important;
-      object-fit: contain;
-      display: block;
-    }
-
-    .kicker {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--ink-muted);
-    }
-
-    .brand-title {
-      display: block;
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--ink-dark);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px;
-      background: var(--pink-soft);
-      border: 1.5px solid var(--pink-rose);
-      border-radius: 999px;
-      box-shadow: 0 6px 18px rgba(21, 26, 34, 0.08);
-    }
-
-    .nav-links a {
-      text-decoration: none !important;
-      color: var(--ink-dark) !important;
-      font-size: 0.86rem;
-      font-weight: 500;
-      padding: 6px 13px;
-      border-radius: 999px;
-      transition: all 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .nav-links a:hover {
-      background: var(--yellow-warm) !important;
-      transform: translateY(-1px);
-      box-shadow: 0 3px 10px rgba(21, 26, 34, 0.12);
-    }
-
-    main.container {
-      margin-top: 26px;
-      margin-bottom: 48px;
-      display: flex;
-      flex-direction: column;
-      gap: 22px;
-    }
-
-    .panel {
-      background: var(--surface) !important;
-      border: 1.5px solid var(--blue-slate) !important;
-      border-radius: 20px !important;
-      padding: 26px 30px !important;
-      box-shadow: 0 12px 28px rgba(21, 26, 34, 0.06);
-      overflow: hidden;
-    }
-
-    .sec-header {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-
-    .sec-badge {
-      flex-shrink: 0;
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: var(--pink-rose);
-      color: var(--ink-dark);
-      border: 1.5px solid #e57a94;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.95rem;
-    }
-
-    .sec-header h2 {
-      margin: 0 0 2px;
-      font-size: 1.3rem;
-      color: var(--ink-dark);
-    }
-
-    .sec-header p {
-      margin: 0;
-      font-size: 0.9rem;
-      color: var(--ink-muted);
-    }
-
-    /* A. Profile */
-    .profile-hero {
-      display: grid;
-      grid-template-columns: 195px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
-    }
-
-    .profile-avatar {
-      width: 195px !important;
-      height: 235px !important;
-      object-fit: cover;
-      border-radius: 16px;
-      border: 3px solid var(--pink-soft);
-      box-shadow: 0 8px 20px rgba(21, 26, 34, 0.1);
-      display: block;
-    }
-
-    .profile-kicker {
-      display: inline-block;
-      background: var(--yellow-warm);
-      color: var(--ink-dark);
-      border: 1px solid var(--lime-olive);
-      border-radius: 999px;
-      padding: 5px 14px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-    }
-
-    .profile-body h1 {
-      margin: 0 0 4px;
-      font-size: 1.85rem;
-      font-weight: 800;
-      color: var(--ink-dark);
-    }
-
-    .profile-degree {
-      margin: 0 0 12px;
-      font-weight: 600;
-      color: var(--ink-body);
-    }
-
-    .profile-bio {
-      margin: 0 0 16px;
-      color: var(--ink-body);
-    }
-
-    .profile-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .skill-pill {
-      background: var(--blue-icy);
-      color: var(--ink-dark);
-      border: 1px solid var(--blue-slate);
-      border-radius: 999px;
-      padding: 5px 13px;
-      font-size: 0.82rem;
-      font-weight: 500;
-    }
-
-    .skill-pill:nth-child(3n + 2) {
-      background: var(--pink-soft);
-      border-color: var(--pink-rose);
-    }
-
-    .skill-pill:nth-child(3n) {
-      background: var(--yellow-warm);
-      border-color: var(--lime-olive);
-    }
-
-    .profile-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .profile-actions a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none !important;
-      background: var(--pink-rose) !important;
-      color: var(--ink-dark) !important;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 9px 18px;
-      border-radius: 12px;
-      border: 1.5px solid #e57a94 !important;
-      box-shadow: 0 5px 14px rgba(247, 145, 169, 0.35);
-      transition: all 0.2s ease;
-    }
-
-    .profile-actions a:hover {
-      background: var(--yellow-warm) !important;
-      border-color: var(--lime-olive) !important;
-      transform: translateY(-2px);
-    }
-
-    .profile-actions a.secondary-btn {
-      background: var(--blue-icy) !important;
-      color: var(--ink-dark) !important;
-      border: 1.5px solid var(--blue-slate) !important;
-      box-shadow: none;
-    }
-
-    .profile-actions a.secondary-btn:hover {
-      background: var(--pink-soft) !important;
-      border-color: var(--pink-rose) !important;
-    }
-
-    /* B & C Filter Buttons (Smart Pastel Pills) */
-    .theme-pills,
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .theme-btn,
-    .filter-btn {
-      cursor: pointer;
-      background: var(--blue-icy) !important;
-      color: var(--ink-dark) !important;
-      border: 1.5px solid var(--blue-slate) !important;
-      border-radius: 999px !important;
-      padding: 6px 15px !important;
-      font-size: 0.84rem !important;
-      font-weight: 600 !important;
-      box-shadow: 0 3px 8px rgba(21, 26, 34, 0.05);
-      transition: all 0.2s ease;
-    }
-
-    .theme-btn:hover,
-    .filter-btn:hover {
-      background: var(--pink-soft) !important;
-      border-color: var(--pink-rose) !important;
-      transform: translateY(-1px);
-    }
-
-    .theme-btn.active,
-    .filter-btn.active {
-      background: var(--yellow-warm) !important;
-      border-color: var(--lime-olive) !important;
-      font-weight: 700 !important;
-      box-shadow: 0 4px 12px rgba(221, 221, 123, 0.45);
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .mini-card {
-      background: #fcfdfd;
-      border: 1.5px solid var(--blue-slate);
-      border-radius: 16px;
-      padding: 18px 20px;
-    }
-
-    .mini-card h3 {
-      margin: 0 0 8px;
-      font-size: 1.05rem;
-      color: var(--ink-dark);
-    }
-
-    .mini-card p {
-      margin: 0;
-      font-size: 0.92rem;
-    }
-
-    /* C. Selected Work & Evidence */
-    .stack {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .work-card {
-      background: #fcfdfd;
-      border: 1.5px solid var(--blue-slate);
-      border-radius: 16px;
-      padding: 20px 22px;
-    }
-
-    .work-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 8px;
-    }
-
-    .work-head h3 {
-      margin: 0;
-      font-size: 1.08rem;
-      color: var(--ink-dark);
-    }
-
-    .clo-chip {
-      flex-shrink: 0;
-      background: var(--pink-soft);
-      color: var(--ink-dark);
-      border: 1px solid var(--pink-rose);
-      border-radius: 999px;
-      padding: 4px 12px;
-      font-size: 0.78rem;
-      font-weight: 700;
-    }
-
-    .work-card p {
-      margin: 0;
-      font-size: 0.93rem;
-    }
-
-    /* Smart Action Pills for Repo / PDF / Poster / Video / Slides */
-    .evidence-actions,
-    .work-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 12px;
-    }
-
-    .evidence-actions {
-      margin-bottom: 14px;
-    }
-
-    .evidence-pill,
-    .work-links a {
-      display: inline-flex !important;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 15px !important;
-      border-radius: 999px !important;
-      border: 1.5px solid var(--blue-slate) !important;
-      background: var(--blue-icy) !important;
-      color: var(--ink-dark) !important;
-      font-weight: 600 !important;
-      font-size: 0.85rem !important;
-      text-decoration: none !important;
-      white-space: nowrap;
-      box-shadow: 0 3px 9px rgba(21, 26, 34, 0.06);
-      transition: all 0.2s ease;
-    }
-
-    .evidence-pill:nth-child(2n) {
-      background: var(--pink-soft) !important;
-      border-color: var(--pink-rose) !important;
-    }
-
-    .evidence-pill:nth-child(3n),
-    .work-links a {
-      background: var(--yellow-warm) !important;
-      border-color: var(--lime-olive) !important;
-    }
-
-    .evidence-pill:hover,
-    .work-links a:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 14px rgba(21, 26, 34, 0.12);
-    }
-
-    /* Kecilkan gambar galeri secara mutlak */
-    .evidence-gallery {
-      display: flex !important;
-      flex-wrap: wrap !important;
-      gap: 12px !important;
-      margin-top: 10px !important;
-    }
-
-    .evidence-thumb {
-      display: block !important;
-      width: 165px !important;
-      height: 110px !important;
-      max-width: 165px !important;
-      max-height: 110px !important;
-      border-radius: 10px !important;
-      overflow: hidden !important;
-      border: 1.5px solid var(--blue-slate) !important;
-      box-shadow: 0 4px 10px rgba(21, 26, 34, 0.07);
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .evidence-thumb:hover {
-      transform: translateY(-2px);
-      border-color: var(--pink-rose) !important;
-    }
-
-    .evidence-thumb img {
-      width: 165px !important;
-      height: 110px !important;
-      max-width: 100% !important;
-      max-height: 100% !important;
-      object-fit: cover !important;
-      display: block !important;
-    }
-
-    /* D. Reflections Accordion */
-    .ref-accordion {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .ref-row-item {
-      border: 1.5px solid var(--blue-slate);
-      border-radius: 16px;
-      background: var(--surface);
-      box-shadow: 0 6px 16px rgba(21, 26, 34, 0.05);
-      overflow: hidden;
-    }
-
-    .ref-row-btn {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      text-align: left;
-      background: linear-gradient(90deg, var(--blue-icy) 0%, #f9fcfd 100%) !important;
-      border: none;
-      padding: 14px 18px;
-      cursor: pointer;
-      color: var(--ink-dark);
-      font-weight: 600;
-      font-size: 0.94rem;
-      transition: background 0.2s ease;
-    }
-
-    .ref-row-btn:hover,
-    .ref-row-btn.open {
-      background: linear-gradient(90deg, var(--pink-soft) 0%, #fff7f8 100%) !important;
-    }
-
-    .ref-row-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
-
-    .ref-num {
-      flex-shrink: 0;
-      background: var(--yellow-warm);
-      color: var(--ink-dark);
-      border: 1.5px solid var(--lime-olive);
-      border-radius: 999px;
-      padding: 3px 10px;
-      font-size: 0.78rem;
-      font-weight: 800;
-    }
-
-    .ref-arrow {
-      flex-shrink: 0;
-      width: 28px;
-      height: 28px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--blue-slate);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.85rem;
-      color: var(--ink-dark);
-      transition: transform 0.2s ease, background 0.2s ease;
-    }
-
-    .ref-row-btn.open .ref-arrow {
-      transform: rotate(90deg);
-      background: var(--yellow-warm);
-      border-color: var(--lime-olive);
-    }
-
-    .ref-content {
-      padding: 18px 20px;
-      border-top: 1.5px solid var(--blue-slate);
-      background: #fcfdfd;
-    }
-
-    .ref-content h3 {
-      margin: 0 0 8px;
-      font-size: 1rem;
-      color: var(--ink-dark);
-    }
-
-    .ref-content p {
-      margin: 0;
-      font-size: 0.92rem;
-    }
-
-    /* E & F */
-    .summary-box {
-      background: #fcfdfd;
-      border: 1.5px solid var(--blue-slate);
-      border-left: 5px solid var(--pink-rose);
-      border-radius: 14px;
-      padding: 16px 20px;
-    }
-
-    .summary-box p {
-      margin: 0;
-      font-size: 0.93rem;
-    }
-
-    .source-list {
-      margin: 0;
-      padding-left: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .source-list li {
-      font-size: 0.93rem;
-    }
-
-    .footer {
-      padding: 20px 0 36px;
-      text-align: center;
-      font-size: 0.88rem;
-      color: var(--ink-muted);
-    }
-
-    @media (max-width: 820px) {
-      .nav-wrap {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .nav-links {
-        flex-wrap: wrap;
-        border-radius: 16px;
-      }
-
-      .profile-hero,
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
-
-      .profile-avatar {
-        width: 160px !important;
-        height: 195px !important;
-      }
-
-      .work-head {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="topbar">
@@ -758,3 +132,324 @@
       <div class="sec-header">
         <span class="sec-badge">C</span>
         <div>
+          <h2>Selected Work and Evidence</h2>
+          <p>Filter artifacts by Course Learning Outcome (CLO) to inspect supporting evidence.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter artifacts by CLO">
+        <button type="button" class="filter-btn active" data-filter="ALL">All Work</button>
+        <button type="button" class="filter-btn" data-filter="CLO1">CLO1 · Explain</button>
+        <button type="button" class="filter-btn" data-filter="CLO2">CLO2 · Construct</button>
+        <button type="button" class="filter-btn" data-filter="CLO3">CLO3 · Develop</button>
+      </div>
+
+      <div class="stack">
+        <article class="work-card" data-clos="CLO1 CLO3">
+          <div class="work-head">
+            <h3>Industry Talk &amp; Academic Writing — Dr. Zahari Othman</h3>
+            <span class="clo-chip">CLO1 · CLO3</span>
+          </div>
+          <p>
+            <strong>My Contribution:</strong> Synthesised academic writing takeaways from Dr. Zahari Othman's talk,
+            researched core thinking frameworks, cross-checked visual/literature consistency, and tracked the process
+            via an independent activity log.
+          </p>
+
+          <div class="evidence-actions">
+            <a
+              href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-pill"
+            >
+              Assignment 1 Repo ↗
+            </a>
+            <a
+              href="artifacts/academic-writing.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-pill"
+            >
+              Academic Writing PDF ↗
+            </a>
+            <a
+              href="images/poster.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-pill"
+            >
+              Talk Poster ↗
+            </a>
+          </div>
+
+          <div class="evidence-gallery" aria-label="Industry Talk Photos">
+            <a
+              href="images/picture1.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-thumb"
+            >
+              <img
+                src="images/picture1.jpeg"
+                alt="Industry Talk photo 1 — Dr. Zahari Othman session"
+                loading="lazy"
+              />
+            </a>
+            <a
+              href="images/picture2.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-thumb"
+            >
+              <img
+                src="images/picture2.jpeg"
+                alt="Industry Talk photo 2 — Session highlights"
+                loading="lazy"
+              />
+            </a>
+          </div>
+        </article>
+
+        <article class="work-card" data-clos="CLO1 CLO2">
+          <div class="work-head">
+            <h3>Google Flu Trends — Data Engineering Lifecycle Video (S02-G7)</h3>
+            <span class="clo-chip">CLO1 · CLO2</span>
+          </div>
+          <p>
+            <strong>My Contribution:</strong> Focused on Transformation &amp; Serving (query filtering at
+            scale, regression signal estimation, serving outputs, and 2013 drift lessons), cover page &amp; YouTube
+            link, slides, and GitHub tracking.
+          </p>
+
+          <div class="evidence-actions">
+            <a
+              href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-pill"
+            >
+              Assignment 2 Repo ↗
+            </a>
+            <a
+              href="https://youtu.be/HJHXenDgu6o"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-pill"
+            >
+              YouTube Video ↗
+            </a>
+            <a
+              href="https://canva.link/tqvl1a8o2cvtxe1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-pill"
+            >
+              Slides ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="work-card" data-clos="CLO2 CLO3">
+          <div class="work-head">
+            <h3>Retail360 — Consulting Proposal &amp; Plan</h3>
+            <span class="clo-chip">CLO2 · CLO3</span>
+          </div>
+          <p><strong>My Contribution:</strong> Framed business requirements, structured the phased data
+            engineering and analytics solution, and aligned project milestones with deliverable dependencies.</p>
+          <div class="work-links">
+            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Retail360" target="_blank" rel="noopener noreferrer">Proposal / Evidence ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PART D: REFLECTION ON ARTIFACTS -->
+    <section id="reflections" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">D</span>
+        <div>
+          <h2>Reflections on Artifacts</h2>
+          <p>Select an item below to expand its reflection.</p>
+        </div>
+      </div>
+
+      <div class="ref-accordion" role="region" aria-label="Artifact reflections">
+        <div class="ref-row-item">
+          <button type="button" class="ref-row-btn" data-ref="academic" aria-expanded="false" aria-controls="ref-academic">
+            <span class="ref-row-left">
+              <span class="ref-num">01</span>
+              <span class="ref-row-title">Academic Writing — Industry Talk &amp; Report (Dr. Zahari Othman)</span>
+            </span>
+            <span class="ref-arrow" aria-hidden="true">▸</span>
+          </button>
+          <div class="ref-content" id="ref-academic" hidden>
+            <h3>Reflection — Industry Talk &amp; Academic Writing (Dr. Zahari Othman)</h3>
+            <p>
+              For the academic writing report based on Dr. Zahari Othman's industry talk, I individually
+              synthesised the main engineering takeaways, structured the document clearly, and organised my work
+              process through an independent activity log. Engaging with industry perspectives helped me
+              connect theoretical data engineering principles with practical communication standards, showing
+              how clear technical writing, accurate attribution, and structured reasoning are essential when
+              translating complex computing concepts for academic and professional audiences (supporting CLO1
+              and CLO3). A key challenge was condensing broad industry insights into a concise, well-evidenced
+              report without losing technical depth, so I focused on logical sectioning and clear linkage to
+              course concepts. If I revise this artifact next, I would incorporate a brief visual summary diagram
+              mapping the speaker's industry workflow insights directly to the data engineering lifecycle.
+            </p>
+          </div>
+        </div>
+
+        <div class="ref-row-item">
+          <button type="button" class="ref-row-btn" data-ref="flu" aria-expanded="false" aria-controls="ref-flu">
+            <span class="ref-row-left">
+              <span class="ref-num">02</span>
+              <span class="ref-row-title">Google Flu Trends Case Study (S02-G7)</span>
+            </span>
+            <span class="ref-arrow" aria-hidden="true">▸</span>
+          </button>
+          <div class="ref-content" id="ref-flu" hidden>
+            <h3>Reflection — Google Flu Trends (S02-G7)</h3>
+            <p>
+              For the Google Flu Trends assignment, I contributed to the Transformation and Serving
+              stages of the data engineering lifecycle by developing visual slides, preparing script
+              explanations, and organising progress tracking so the workflow could be explained clearly
+              to our audience. Working on query filtering at scale, regression-based signal estimation,
+              and serving outputs alongside the 2013 data drift lesson helped me apply systems thinking
+              and lifecycle concepts, showing how raw search signals require careful validation, privacy protection,
+              and transformation before they can reliably inform public health decisions (supporting CLO1 and CLO2).
+              A key challenge was deciding how to keep technical stages accurate without overwhelming viewers
+              with jargon, so I prioritised clear stage boundaries and concrete examples of why signal drift
+              degrades predictions over time. If I revise this artifact next, I would add a clearer visual
+              comparison showing how early data quality and drift checks prevent flawed downstream outputs.
+            </p>
+          </div>
+        </div>
+
+        <div class="ref-row-item">
+          <button type="button" class="ref-row-btn" data-ref="retail360" aria-expanded="false" aria-controls="ref-retail360">
+            <span class="ref-row-left">
+              <span class="ref-num">03</span>
+              <span class="ref-row-title">Retail360 Consulting Proposal</span>
+            </span>
+            <span class="ref-arrow" aria-hidden="true">▸</span>
+          </button>
+          <div class="ref-content" id="ref-retail360" hidden>
+            <h3>Reflection — Retail360 Consulting Proposal</h3>
+            <p>
+              Put your Retail360 reflection here — how you framed business needs into a practical data engineering and analytics plan, sequenced milestones, and balanced scope against realistic delivery constraints.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART E: COURSE LEARNING SUMMARY -->
+    <section id="summary" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">E</span>
+        <div>
+          <h2>Course Learning Summary</h2>
+          <p>Key takeaways, how your view of data engineering evolved, and next learning goals.</p>
+        </div>
+      </div>
+      <div class="summary-box">
+        <p>
+          [Summarise what you learned in SCST1133, how your perspective shifted from isolated tools/outputs to
+          end-to-end data quality, governance, and decision impact, and what skills you plan to deepen next.]
+        </p>
+      </div>
+    </section>
+
+    <!-- PART F: SOURCES AND ACKNOWLEDGEMENTS -->
+    <section id="sources" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">F</span>
+        <div>
+          <h2>Sources and Acknowledgements</h2>
+          <p>Credits for course materials, references, templates, and digital/AI assistance.</p>
+        </div>
+      </div>
+      <ul class="source-list">
+        <li><strong>Course &amp; Case Materials:</strong> UTM SCST1133 lecture/sharing materials, Google Flu Trends case, and Retail360 case brief.</li>
+        <li><strong>References &amp; Templates:</strong> [List papers, books, slide templates, icons, or images used].</li>
+        <li><strong>Digital &amp; AI Tools Disclosure:</strong> [Explain clearly when and how digital/AI tools assisted in drafting, structuring layout/code, or refining notes, with final work reviewed and written in your own words].</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>SCST1133 Data Engineering Ecosystem · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const themeBtns = document.querySelectorAll('#journey .filter-btn, #journey .theme-btn');
+      const themeCards = document.querySelectorAll('#journey .mini-card, #journey article');
+
+      if (themeBtns.length && themeCards.length) {
+        themeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = (btn.dataset.theme || btn.textContent || 'ALL').trim().toLowerCase();
+
+            themeBtns.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            themeCards.forEach((card) => {
+              const title = (
+                card.dataset.theme ||
+                card.querySelector('h3')?.textContent ||
+                ''
+              )
+                .trim()
+                .toLowerCase();
+
+              const show = target === 'all' || target === 'all themes' || title === target;
+              card.style.display = show ? '' : 'none';
+            });
+          });
+        });
+      }
+
+      const filterButtons = document.querySelectorAll('#work .filter-btn');
+      const workCards = document.querySelectorAll('#work .work-card');
+
+      if (filterButtons.length && workCards.length) {
+        filterButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const selected = (btn.dataset.filter || 'ALL').trim().toUpperCase();
+
+            filterButtons.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            workCards.forEach((card) => {
+              const clos = (card.dataset.clos || '').toUpperCase();
+              const show = selected === 'ALL' || clos.includes(selected);
+              card.style.display = show ? '' : 'none';
+            });
+          });
+        });
+      }
+
+      const refBtns = document.querySelectorAll('#reflections .ref-row-btn');
+
+      if (refBtns.length) {
+        refBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const key = btn.dataset.ref;
+            const targetPanel = document.getElementById('ref-' + key);
+            if (!targetPanel) return;
+
+            const willOpen = targetPanel.hidden;
+            targetPanel.hidden = !willOpen;
+            btn.classList.toggle('open', willOpen);
+            btn.setAttribute('aria-expanded', String(willOpen));
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
