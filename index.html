@@ -28,8 +28,16 @@
   </header>
 
   <main class="container">
-    <!-- A. HOME AND PROFESSIONAL PROFILE -->
+    <!-- PART A: HOME AND PROFESSIONAL PROFILE -->
     <section id="profile" class="panel">
+      <div class="sec-header">
+        <span class="sec-badge">A</span>
+        <div>
+          <h2>Home &amp; Professional Profile</h2>
+          <p>Academic background, data engineering focus, and core capabilities.</p>
+        </div>
+      </div>
+
       <div class="profile-hero">
         <img src="images/pfp.jpg" alt="Nur Hazirah Fatini" class="profile-avatar" />
 
@@ -59,7 +67,7 @@
       </div>
     </section>
 
-    <!-- B. LEARNING JOURNEY -->
+    <!-- PART B: LEARNING JOURNEY -->
     <section id="journey" class="panel">
       <div class="sec-header">
         <span class="sec-badge">B</span>
@@ -119,7 +127,7 @@
       </div>
     </section>
 
-    <!-- C. SELECTED WORK AND EVIDENCE -->
+    <!-- PART C: SELECTED WORK AND EVIDENCE -->
     <section id="work" class="panel">
       <div class="sec-header">
         <span class="sec-badge">C</span>
@@ -256,7 +264,7 @@
       </div>
     </section>
 
-    <!-- D. REFLECTION ON ARTIFACTS -->
+    <!-- PART D: REFLECTION ON ARTIFACTS -->
     <section id="reflections" class="panel">
       <div class="sec-header">
         <span class="sec-badge">D</span>
@@ -336,7 +344,7 @@
       </div>
     </section>
 
-    <!-- E. COURSE LEARNING SUMMARY -->
+    <!-- PART E: COURSE LEARNING SUMMARY -->
     <section id="summary" class="panel">
       <div class="sec-header">
         <span class="sec-badge">E</span>
@@ -353,7 +361,7 @@
       </div>
     </section>
 
-    <!-- F. SOURCES AND ACKNOWLEDGEMENTS -->
+    <!-- PART F: SOURCES AND ACKNOWLEDGEMENTS -->
     <section id="sources" class="panel">
       <div class="sec-header">
         <span class="sec-badge">F</span>
@@ -361,3 +369,90 @@
           <h2>Sources and Acknowledgements</h2>
           <p>Credits for course materials, references, templates, and digital/AI assistance.</p>
         </div>
+      </div>
+      <ul class="source-list">
+        <li><strong>Course &amp; Case Materials:</strong> UTM SCST1133 lecture/sharing materials, Google Flu Trends case, and Retail360 case brief.</li>
+        <li><strong>References &amp; Templates:</strong> [List papers, books, slide templates, icons, or images used].</li>
+        <li><strong>Digital &amp; AI Tools Disclosure:</strong> [Explain clearly when and how digital/AI tools assisted in drafting, structuring layout/code, or refining notes, with final work reviewed and written in your own words].</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>SCST1133 Data Engineering Ecosystem · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Filter Bahagian B: Learning Journey (#journey)
+      const themeBtns = document.querySelectorAll('#journey .filter-btn, #journey .theme-btn');
+      const themeCards = document.querySelectorAll('#journey .mini-card, #journey article');
+
+      if (themeBtns.length && themeCards.length) {
+        themeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = (btn.dataset.theme || btn.textContent || 'ALL').trim().toLowerCase();
+
+            themeBtns.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            themeCards.forEach((card) => {
+              const title = (
+                card.dataset.theme ||
+                card.querySelector('h3')?.textContent ||
+                ''
+              )
+                .trim()
+                .toLowerCase();
+
+              const show = target === 'all' || target === 'all themes' || title === target;
+              card.style.display = show ? '' : 'none';
+            });
+          });
+        });
+      }
+
+      // 2. Filter Bahagian C: Selected Work & Evidence (#work)
+      const filterButtons = document.querySelectorAll('#work .filter-btn');
+      const workCards = document.querySelectorAll('#work .work-card');
+
+      if (filterButtons.length && workCards.length) {
+        filterButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const selected = (btn.dataset.filter || 'ALL').trim().toUpperCase();
+
+            filterButtons.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            workCards.forEach((card) => {
+              const clos = (card.dataset.clos || '').toUpperCase();
+              const show = selected === 'ALL' || clos.includes(selected);
+              card.style.display = show ? '' : 'none';
+            });
+          });
+        });
+      }
+
+      // 3. Vertical List Reflections Toggle (#reflections)
+      const refBtns = document.querySelectorAll('#reflections .ref-row-btn');
+
+      if (refBtns.length) {
+        refBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const key = btn.dataset.ref;
+            const targetPanel = document.getElementById('ref-' + key);
+            if (!targetPanel) return;
+
+            const willOpen = targetPanel.hidden;
+            targetPanel.hidden = !willOpen;
+            btn.classList.toggle('open', willOpen);
+            btn.setAttribute('aria-expanded', String(willOpen));
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
