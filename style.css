@@ -204,15 +204,15 @@ main.container {
 }
 
 .profile-kicker {
-  display: inline-block;
-  background: var(--yellow-warm);
-  color: var(--ink-dark);
-  border: 1px solid var(--lime-olive);
-  border-radius: 999px;
-  padding: 5px 14px;
-  font-size: 0.82rem;
-  font-weight: 600;
-  margin-bottom: 10px;
+  display: inline-block !important;
+  background: #FFDBDF !important;
+  color: var(--ink-dark) !important;
+  border: 1.5px solid #F791A9 !important;
+  border-radius: 999px !important;
+  padding: 5px 14px !important;
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 10px !important;
 }
 
 .profile-body h1 {
@@ -261,26 +261,30 @@ main.container {
 }
 
 .profile-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
 }
 
 .profile-actions a,
-.profile-actions a.secondary-btn {
+.profile-actions a:link,
+.profile-actions a:visited,
+.profile-actions a.secondary-btn,
+.profile-actions a.secondary-btn:link,
+.profile-actions a.secondary-btn:visited {
   display: inline-flex !important;
   align-items: center;
   justify-content: center;
   text-decoration: none !important;
-  background: #BAD6DA !important;
+  background: #DDDD7B !important;
   color: var(--ink-dark) !important;
   font-size: 0.9rem;
   font-weight: 600;
   padding: 9px 18px;
   border-radius: 12px;
-  border: 1.5px solid #8fb8be !important;
+  border: 1.5px solid #b8b85c !important;
   box-shadow: 0 4px 12px rgba(21, 26, 34, 0.08) !important;
-  transition: all 0.2s ease;
+  transition: all 0.2s ease !important;
 }
 
 .profile-actions a:hover,
@@ -288,20 +292,8 @@ main.container {
   background: #F791A9 !important;
   border-color: #e57a94 !important;
   color: var(--ink-dark) !important;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(247, 145, 169, 0.4) !important;
-}
-
-.profile-actions a.secondary-btn {
-  background: var(--blue-icy) !important;
-  color: var(--ink-dark) !important;
-  border: 1.5px solid var(--blue-slate) !important;
-  box-shadow: none;
-}
-
-.profile-actions a.secondary-btn:hover {
-  background: var(--pink-soft) !important;
-  border-color: var(--pink-rose) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(247, 145, 169, 0.42) !important;
 }
 
 /* B & C Filter Buttons */
@@ -458,7 +450,7 @@ main.container {
   box-shadow: 0 6px 14px rgba(21, 26, 34, 0.12);
 }
 
-/* Gallery Thumbnails — dipaksa kecil & kemas */
+/* Gallery Thumbnails */
 .evidence-gallery {
   display: flex !important;
   flex-wrap: wrap !important;
@@ -496,7 +488,7 @@ main.container {
   display: block !important;
 }
 
-/* D. Reflections Accordion — dipaksa nampak smart & bukan kotak kelabu */
+/* D. Reflections Accordion */
 #reflections .ref-list,
 #reflections .ref-accordion {
   display: flex !important;
