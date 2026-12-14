@@ -692,4 +692,29 @@ main.container {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  /* Distinct pastel shading for Part D reflection tabs (01 - 04) */
+#reflections .ref-accordion .ref-row-item:nth-child(1) .ref-row-btn {
+  background: linear-gradient(135deg, #e8f4fa 0%, #d4ebf6 100%) !important;
+  border-color: #b7dced !important;
+  box-shadow: 0 3px 10px rgba(32, 98, 128, 0.08) !important;
+}
+
+#reflections .ref-accordion .ref-row-item:nth-child(2) .ref-row-btn {
+  background: linear-gradient(135deg, #fdecef 0%, #fad9e0 100%) !important;
+  border-color: #f0beca !important;
+  box-shadow: 0 3px 10px rgba(145, 58, 82, 0.08) !important;
+}
+
+#reflections .ref-accordion .ref-row-item:nth-child(3) .ref-row-btn {
+  background: linear-gradient(135deg, #fff7dc 0%, #fceab3 100%) !important;
+  border-color: #efd388 !important;
+  box-shadow: 0 3px 10px rgba(140, 108, 22, 0.08) !important;
+}
+
+#reflections .ref-accordion .ref-row-item:nth-child(4) .ref-row-btn {
+  background: linear-gradient(135deg, #e7f7ef 0%, #d1efe1 100%) !important;
+  border-color: #abdcc6 !important;
+  box-shadow: 0 3px 10px rgba(34, 112, 78, 0.08) !important;
+}
 }
