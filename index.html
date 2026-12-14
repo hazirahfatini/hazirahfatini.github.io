@@ -5,6 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SCST1133 E-Portfolio · Nur Hazirah Fatini</title>
   <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Distinct pastel shading for Part D reflection tabs (01 - 04) */
+    #reflections .ref-row-item:nth-child(1) .ref-row-btn {
+      background: linear-gradient(135deg, #eef7fb 0%, #e1f1f8 100%);
+      border-color: #c8e2ee;
+      box-shadow: 0 3px 10px rgba(32, 98, 128, 0.08);
+    }
+    #reflections .ref-row-item:nth-child(2) .ref-row-btn {
+      background: linear-gradient(135deg, #fdf0f3 0%, #fae3e8 100%);
+      border-color: #f2ccd5;
+      box-shadow: 0 3px 10px rgba(145, 58, 82, 0.08);
+    }
+    #reflections .ref-row-item:nth-child(3) .ref-row-btn {
+      background: linear-gradient(135deg, #fff9e6 0%, #fcf0c7 100%);
+      border-color: #f3dfa2;
+      box-shadow: 0 3px 10px rgba(140, 108, 22, 0.08);
+    }
+    #reflections .ref-row-item:nth-child(4) .ref-row-btn {
+      background: linear-gradient(135deg, #edf9f3 0%, #dcf3e8 100%);
+      border-color: #bce3d1;
+      box-shadow: 0 3px 10px rgba(34, 112, 78, 0.08);
+    }
+    #reflections .ref-row-btn:hover,
+    #reflections .ref-row-btn.open,
+    #reflections .ref-row-btn[aria-expanded="true"] {
+      filter: brightness(0.985);
+      transform: translateY(-1px);
+    }
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -54,7 +83,7 @@
             <span class="skill-pill">Data Engineering Lifecycle</span>
             <span class="skill-pill">Transformation &amp; Serving</span>
             <span class="skill-pill">Git &amp; GitHub (Repos &amp; Project Boards)</span>
-            <span class="skill-pill">Consulting Proposal &amp; Timeline Planning</span>
+            <span class="skill-pill">Design Thinking &amp; Prototyping</span>
             <span class="skill-pill">Data Quality &amp; Drift Awareness</span>
             <span class="skill-pill">Requirement Framing</span>
             <span class="skill-pill">Decision-Oriented Reporting</span>
@@ -112,7 +141,7 @@
         </article>
         <article class="mini-card" data-theme="innovation">
           <h3>Innovation</h3>
-          <p>Structured problem framing, consulting approaches, and modern data practices. Applied structured requirement scoping and consulting planning when outlining the Retail360 analytics solution and milestone timeline.</p>
+          <p>Structured problem framing, design thinking, and data-driven solution planning. Applied the five Design Thinking stages (Empathize, Define, Ideate, Prototype, and Test) to frame a data-based solution for the OR Tech case study.</p>
         </article>
       </div>
     </section>
@@ -282,13 +311,22 @@
 
         <article class="work-card" data-clos="CLO2 CLO3">
           <div class="work-head">
-            <h3>Retail360 — Consulting Proposal &amp; Plan</h3>
+            <h3>Case Study from OR Tech using Design Thinking (S02-G7)</h3>
             <span class="clo-chip">CLO2 · CLO3</span>
           </div>
-          <p><strong>My Contribution:</strong> Framed business requirements, structured the phased data
-            engineering and analytics solution, and aligned project milestones with deliverable dependencies.</p>
+          <p>
+            <strong>My Contribution:</strong> Collaborating on the group Design Thinking project for the OR Tech case
+            study across Empathize, Define, Ideate, Prototype, and Test phases, documenting data-driven problem
+            framing, low-fidelity prototyping, group report &amp; video deliverables, and GitHub task logs.
+          </p>
           <div class="work-links">
-            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Retail360" target="_blank" rel="noopener noreferrer">Proposal / Evidence ↗</a>
+            <a
+              href="https://github.com/hazirahfatini/SCST1133-S02-G7-ORTech-Design-Thinking"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              SCST1133-S02-G7-ORTech-Design-Thinking Repo ↗
+            </a>
           </div>
         </article>
       </div>
@@ -357,17 +395,45 @@
         </div>
 
         <div class="ref-row-item">
-          <button type="button" class="ref-row-btn" data-ref="retail360" aria-expanded="false" aria-controls="ref-retail360">
+          <button type="button" class="ref-row-btn" data-ref="ortech" aria-expanded="false" aria-controls="ref-ortech">
             <span class="ref-row-left">
               <span class="ref-num">03</span>
-              <span class="ref-row-title">Retail360 Consulting Proposal</span>
+              <span class="ref-row-title">Academic Writing — ORTECH Industry Talk (Muhammad Haziq)</span>
             </span>
             <span class="ref-arrow" aria-hidden="true">▸</span>
           </button>
-          <div class="ref-content" id="ref-retail360" hidden>
-            <h3>Reflection — Retail360 Consulting Proposal</h3>
+          <div class="ref-content" id="ref-ortech" hidden>
+            <h3>Reflection — Academic Writing &amp; ORTECH Industry Talk (Muhammad Haziq)</h3>
             <p>
-              Put your Retail360 reflection here — how you framed business needs into a practical data engineering and analytics plan, sequenced milestones, and balanced scope against realistic delivery constraints.
+              Attending Muhammad Haziq's ORTECH industry talk and drafting Section 1.2 ("Steps to Handle a Data
+              Engineering Project") gave me a clearer view of how structured project stages work in industry
+              practice, including the eight-stage ORTECH lifecycle. I documented key takeaways from the session,
+              developed an eight-stage flowchart and table template, and tracked my progress through the GitHub
+              activity log (supporting CLO1 and CLO3). A key challenge was organising multi-stage engineering
+              steps so they remain practical and easy to follow without skipping important context, so I focused on
+              clear stage flow and structured table formatting. If I revise this work next, I would include concrete
+              examples of deliverables and verification checks for each stage.
+            </p>
+          </div>
+        </div>
+
+        <div class="ref-row-item">
+          <button type="button" class="ref-row-btn" data-ref="dt_ortech" aria-expanded="false" aria-controls="ref-dt_ortech">
+            <span class="ref-row-left">
+              <span class="ref-num">04</span>
+              <span class="ref-row-title">Case Study from OR Tech using Design Thinking (S02-G7)</span>
+            </span>
+            <span class="ref-arrow" aria-hidden="true">▸</span>
+          </button>
+          <div class="ref-content" id="ref-dt_ortech" hidden>
+            <h3>Reflection — Case Study from OR Tech using Design Thinking</h3>
+            <p>
+              Applying the Design Thinking process (Empathize, Define, Ideate, Prototype, and Test) to the OR Tech
+              case study helps me connect user-centred problem framing with practical data-driven solutions in a
+              team setting (supporting CLO2 and CLO3). Structuring user insights, defining clear problems, brainstorming
+              options, and building a low-fidelity prototype before testing encourages iterative improvement rather than
+              jumping straight to implementation. As we progress through the project, the main focus is keeping team
+              milestones aligned, documenting evidence across every phase, and refining the prototype based on feedback.
             </p>
           </div>
         </div>
@@ -385,8 +451,13 @@
       </div>
       <div class="summary-box">
         <p>
-          [Summarise what you learned in SCST1133, how your perspective shifted from isolated tools/outputs to
-          end-to-end data quality, governance, and decision impact, and what skills you plan to deepen next.]
+          Throughout SCST1133 (Data Engineering Ecosystem), my perspective shifted from viewing data work as
+          isolated scripts or final charts to understanding the full end-to-end lifecycle—from ingestion and
+          storage to transformation, validation, and serving. Case studies like Google Flu Trends, industry talks
+          by Dr. Zahari Othman and Muhammad Haziq (ORTECH), and the OR Tech Design Thinking project showed me
+          how upstream data quality, drift awareness, structured project stages, and user-centred prototyping
+          support reliable decisions. Moving forward, I plan to deepen my hands-on skills in building
+          reproducible data pipelines, automated data quality checks, and clear technical communication.
         </p>
       </div>
     </section>
@@ -401,9 +472,9 @@
         </div>
       </div>
       <ul class="source-list">
-        <li><strong>Course &amp; Case Materials:</strong> UTM SCST1133 lecture/sharing materials, Google Flu Trends case, and Retail360 case brief.</li>
-        <li><strong>References &amp; Templates:</strong> [List papers, books, slide templates, icons, or images used].</li>
-        <li><strong>Digital &amp; AI Tools Disclosure:</strong> [Explain clearly when and how digital/AI tools assisted in drafting, structuring layout/code, or refining notes, with final work reviewed and written in your own words].</li>
+        <li><strong>Course &amp; Case Materials:</strong> UTM SCST1133 lecture/sharing materials, Google Flu Trends case, OR Tech case study &amp; Design Thinking brief, and industry talks by Dr. Zahari Othman and Muhammad Haziq (ORTECH).</li>
+        <li><strong>Tools &amp; Platforms:</strong> GitHub &amp; GitHub Pages for repository hosting and activity tracking, Canva for presentation slides, and custom HTML/CSS/JavaScript for the e-portfolio layout.</li>
+        <li><strong>Digital &amp; AI Tools Disclosure:</strong> AI tools were used to assist in brainstorming structure, troubleshooting HTML/CSS layout alignment, and refining wording, with final work reviewed and written in my own words.</li>
       </ul>
     </section>
   </main>
