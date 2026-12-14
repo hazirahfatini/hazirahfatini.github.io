@@ -1,4 +1,38 @@
-<!-- PART B: LEARNING JOURNEY -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCST1133 E-Portfolio — Nur Hazirah Fatini</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">SCST1133 · Data Engineering Ecosystem · Section 02</span>
+        <h1>Nur Hazirah Fatini Binti Rashid</h1>
+        <p class="subtitle">A26CS0297 · Faculty of Computing, Universiti Teknologi Malaysia (UTM)</p>
+        <div class="hero-actions">
+          <a href="https://github.com/hazirahfatini" target="_blank" rel="noopener noreferrer" class="btn primary">GitHub ↗</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn secondary">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="topnav" aria-label="Section navigation">
+    <div class="container nav-inner">
+      <a href="#journey">B. Learning Journey</a>
+      <a href="#work">C. Selected Work</a>
+      <a href="#reflections">D. Reflections</a>
+      <a href="#summary">E. Summary</a>
+      <a href="#sources">F. Sources</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- PART B: LEARNING JOURNEY -->
     <section id="journey" class="panel">
       <div class="sec-header">
         <span class="sec-badge">B</span>
@@ -386,3 +420,40 @@
         <li><strong>Digital &amp; AI Tools Disclosure:</strong> AI tools were used to assist in brainstorming structure, troubleshooting HTML/CSS layout alignment, and refining wording; all artifacts, reflections, and final content were reviewed and written in my own words.</li>
       </ul>
     </section>
+  </main>
+
+  <script>
+    document.querySelectorAll('.theme-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.theme-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const theme = btn.dataset.theme;
+        document.querySelectorAll('#journey .mini-card').forEach((card) => {
+          card.style.display = theme === 'all' || card.dataset.theme === theme ? '' : 'none';
+        });
+      });
+    });
+
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('#work .work-card').forEach((card) => {
+          const clos = (card.dataset.clos || '').split(/\s+/);
+          card.style.display = filter === 'ALL' || clos.includes(filter) ? '' : 'none';
+        });
+      });
+    });
+
+    document.querySelectorAll('.ref-row-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.getAttribute('aria-controls'));
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        if (target) target.hidden = expanded;
+      });
+    });
+  </script>
+</body>
+</html>
