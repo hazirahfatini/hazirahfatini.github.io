@@ -1,75 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SCST1133 E-Portfolio · Nur Hazirah Fatini</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="topbar">
-    <div class="container nav-wrap">
-      <div class="brand">
-        <img src="images/logo_utm.webp" alt="UTM Logo" class="fc-logo" />
-        <div>
-          <span class="kicker">SCST1133 · Data Engineering Ecosystem</span>
-          <strong class="brand-title">Individual E-Portfolio</strong>
-        </div>
-      </div>
-      <nav class="nav-links" aria-label="Section navigation">
-        <a href="#profile">Profile</a>
-        <a href="#journey">Journey</a>
-        <a href="#work">Work &amp; Evidence</a>
-        <a href="#reflections">Reflections</a>
-        <a href="#summary">Summary</a>
-        <a href="#sources">Sources</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- PART A: HOME AND PROFESSIONAL PROFILE -->
-    <section id="profile" class="panel">
-      <div class="sec-header">
-        <span class="sec-badge">A</span>
-        <div>
-          <h2>Home &amp; Professional Profile</h2>
-          <p>Academic background, data engineering focus, and core capabilities.</p>
-        </div>
-      </div>
-
-      <div class="profile-hero">
-        <img src="images/pfp.jpg" alt="Nur Hazirah Fatini" class="profile-avatar" />
-
-        <div class="profile-body">
-          <span class="profile-kicker">Computing Student · Data Engineering Interest</span>
-          <h1>Nur Hazirah Fatini</h1>
-          <p class="profile-degree">Bachelor in Computer Science (Data Engineering) · UTM Faculty of Computing</p>
-          <p class="profile-bio">
-            I am a UTM computing student interested in data engineering and turning messy data into clear, dependable insights for decision-making. SCST1133 has shaped how I look at data lifecycles, trade-offs, and responsibility in real-world projects. I use this e-portfolio to track my selected work, reflections, and progress throughout the course.
-          </p>
-
-          <p class="profile-subnote">Core focus areas &amp; practices I developed across SCST1133:</p>
-          <div class="profile-tags">
-            <span class="skill-pill">Data Engineering Lifecycle</span>
-            <span class="skill-pill">Transformation &amp; Serving</span>
-            <span class="skill-pill">Git &amp; GitHub (Repos &amp; Project Boards)</span>
-            <span class="skill-pill">Consulting Proposal &amp; Timeline Planning</span>
-            <span class="skill-pill">Data Quality &amp; Drift Awareness</span>
-            <span class="skill-pill">Requirement Framing</span>
-            <span class="skill-pill">Decision-Oriented Reporting</span>
-          </div>
-
-          <p class="profile-subnote">Explore my repositories, logs, and professional profile:</p>
-          <div class="profile-actions">
-            <a href="https://github.com/hazirahfatini" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-            <a href="https://www.linkedin.com/in/hazirah-fatini-635b99445/" target="_blank" rel="noopener noreferrer" class="secondary-btn">LinkedIn</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PART B: LEARNING JOURNEY -->
+<!-- PART B: LEARNING JOURNEY -->
     <section id="journey" class="panel">
       <div class="sec-header">
         <span class="sec-badge">B</span>
@@ -112,7 +41,7 @@
         </article>
         <article class="mini-card" data-theme="innovation">
           <h3>Innovation</h3>
-          <p>Structured problem framing, consulting approaches, and modern data practices. Applied structured requirement scoping and consulting planning when outlining the Retail360 analytics solution and milestone timeline.</p>
+          <p>Structured problem framing, design thinking, and data-driven solution planning. Applied the five Design Thinking stages (Empathize, Define, Ideate, Prototype, and Test) to frame a data-based solution for the OR Tech case study.</p>
         </article>
       </div>
     </section>
@@ -278,16 +207,35 @@
               Talk Poster ↗
             </a>
           </div>
+
+          <div class="evidence-gallery" aria-label="ORTECH Talk Poster">
+            <a
+              href="images/poster2.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="evidence-thumb"
+            >
+              <img
+                src="images/poster2.jpeg"
+                alt="ORTECH Industry Talk poster"
+                loading="lazy"
+              />
+            </a>
+          </div>
         </article>
+
         <article class="work-card" data-clos="CLO2 CLO3">
           <div class="work-head">
-            <h3>Retail360 — Consulting Proposal &amp; Plan</h3>
+            <h3>Case Study from OR Tech using Design Thinking (S02-G7)</h3>
             <span class="clo-chip">CLO2 · CLO3</span>
           </div>
-          <p><strong>My Contribution:</strong> Framed business requirements, structured the phased data
-            engineering and analytics solution, and aligned project milestones with deliverable dependencies.</p>
+          <p>
+            <strong>My Contribution:</strong> Collaborating on the group Design Thinking project for the OR Tech case
+            study across Empathize, Define, Ideate, Prototype, and Test phases, documenting data-driven problem
+            framing, low-fidelity prototyping, group report &amp; video deliverables, and GitHub task logs.
+          </p>
           <div class="work-links">
-            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Retail360" target="_blank" rel="noopener noreferrer">Proposal / Evidence ↗</a>
+            <a href="https://github.com/hazirahfatini/SCST1133-S02-G7-Assignment2" target="_blank" rel="noopener noreferrer">Project Repo / Evidence ↗</a>
           </div>
         </article>
       </div>
@@ -379,23 +327,22 @@
         </div>
 
         <div class="ref-row-item">
-          <button type="button" class="ref-row-btn" data-ref="retail360" aria-expanded="false" aria-controls="ref-retail360">
+          <button type="button" class="ref-row-btn" data-ref="dt_ortech" aria-expanded="false" aria-controls="ref-dt_ortech">
             <span class="ref-row-left">
               <span class="ref-num">04</span>
-              <span class="ref-row-title">Retail360 Consulting Proposal</span>
+              <span class="ref-row-title">Design Thinking Project — Case Study from OR Tech</span>
             </span>
             <span class="ref-arrow" aria-hidden="true">▸</span>
           </button>
-          <div class="ref-content" id="ref-retail360" hidden>
-            <h3>Reflection — Retail360 Consulting Proposal</h3>
+          <div class="ref-content" id="ref-dt_ortech" hidden>
+            <h3>Reflection — Design Thinking Project (Case Study from OR Tech)</h3>
             <p>
-              Working on the Retail360 consulting proposal helped me practice translating business needs into a
-              structured data engineering and analytics plan. I focused on framing clear requirements, outlining
-              practical solution phases, and sequencing project milestones so deliverables aligned with realistic
-              dependencies (supporting CLO2 and CLO3). One challenge was balancing ambitious analytics ideas
-              against time and resource constraints, which taught me to prioritise high-value foundations before
-              advanced layers. If I revise this artifact next, I would add clearer risk-mitigation checkpoints and
-              measurable success criteria for each milestone.
+              Applying the Design Thinking process (Empathize, Define, Ideate, Prototype, and Test) to the OR Tech
+              case study helps me connect user-centred problem framing with practical data-driven solutions in a
+              team setting (supporting CLO2 and CLO3). Structuring user insights, defining clear problems, brainstorming
+              options, and building a low-fidelity prototype before testing encourages iterative improvement rather than
+              jumping straight to implementation. As we progress through the project, the main focus is keeping team
+              milestones aligned, documenting evidence across every phase, and refining the prototype based on feedback.
             </p>
           </div>
         </div>
@@ -413,8 +360,13 @@
       </div>
       <div class="summary-box">
         <p>
-          [Summarise what you learned in SCST1133, how your perspective shifted from isolated tools/outputs to
-          end-to-end data quality, governance, and decision impact, and what skills you plan to deepen next.]
+          Throughout SCST1133 (Data Engineering Ecosystem), my perspective shifted from viewing data work as
+          isolated scripts or final charts to understanding the full end-to-end lifecycle—from ingestion and
+          storage to transformation, validation, and serving. Case studies like Google Flu Trends, industry talks
+          by Dr. Zahari Othman and Muhammad Haziq (ORTECH), and the OR Tech Design Thinking project showed me
+          how upstream data quality, drift awareness, structured project stages, and user-centred prototyping
+          support reliable decisions. Moving forward, I plan to deepen my hands-on skills in building
+          reproducible data pipelines, automated data quality checks, and clear technical communication.
         </p>
       </div>
     </section>
@@ -429,85 +381,8 @@
         </div>
       </div>
       <ul class="source-list">
-        <li><strong>Course &amp; Case Materials:</strong> UTM SCST1133 lecture/sharing materials, Google Flu Trends case, and Retail360 case brief.</li>
-        <li><strong>References &amp; Templates:</strong> [List papers, books, slide templates, icons, or images used].</li>
-        <li><strong>Digital &amp; AI Tools Disclosure:</strong> [Explain clearly when and how digital/AI tools assisted in drafting, structuring layout/code, or refining notes, with final work reviewed and written in your own words].</li>
+        <li><strong>Course &amp; Case Materials:</strong> UTM SCST1133 lecture notes, Google Flu Trends case study, OR Tech case study &amp; Design Thinking brief, and industry talk sessions by Dr. Zahari Othman and Muhammad Haziq (ORTECH).</li>
+        <li><strong>Tools &amp; Platforms:</strong> GitHub &amp; GitHub Pages for repository hosting and activity tracking, Canva for presentation slides, and custom HTML/CSS/JavaScript for the e-portfolio layout.</li>
+        <li><strong>Digital &amp; AI Tools Disclosure:</strong> AI tools were used to assist in brainstorming structure, troubleshooting HTML/CSS layout alignment, and refining wording; all artifacts, reflections, and final content were reviewed and written in my own words.</li>
       </ul>
     </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>SCST1133 Data Engineering Ecosystem · Hosted on GitHub Pages</p>
-    </div>
-  </footer>
-
-  <script>
-    (function () {
-      const themeBtns = document.querySelectorAll('#journey .filter-btn, #journey .theme-btn');
-      const themeCards = document.querySelectorAll('#journey .mini-card, #journey article');
-
-      if (themeBtns.length && themeCards.length) {
-        themeBtns.forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const target = (btn.dataset.theme || btn.textContent || 'ALL').trim().toLowerCase();
-
-            themeBtns.forEach((b) => b.classList.remove('active'));
-            btn.classList.add('active');
-
-            themeCards.forEach((card) => {
-              const title = (
-                card.dataset.theme ||
-                card.querySelector('h3')?.textContent ||
-                ''
-              )
-                .trim()
-                .toLowerCase();
-
-              const show = target === 'all' || target === 'all themes' || title === target;
-              card.style.display = show ? '' : 'none';
-            });
-          });
-        });
-      }
-
-      const filterButtons = document.querySelectorAll('#work .filter-btn');
-      const workCards = document.querySelectorAll('#work .work-card');
-
-      if (filterButtons.length && workCards.length) {
-        filterButtons.forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const selected = (btn.dataset.filter || 'ALL').trim().toUpperCase();
-
-            filterButtons.forEach((b) => b.classList.remove('active'));
-            btn.classList.add('active');
-
-            workCards.forEach((card) => {
-              const clos = (card.dataset.clos || '').toUpperCase();
-              const show = selected === 'ALL' || clos.includes(selected);
-              card.style.display = show ? '' : 'none';
-            });
-          });
-        });
-      }
-
-      const refBtns = document.querySelectorAll('#reflections .ref-row-btn');
-
-      if (refBtns.length) {
-        refBtns.forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const key = btn.dataset.ref;
-            const targetPanel = document.getElementById('ref-' + key);
-            if (!targetPanel) return;
-
-            const willOpen = targetPanel.hidden;
-            targetPanel.hidden = !willOpen;
-            btn.classList.toggle('open', willOpen);
-            btn.setAttribute('aria-expanded', String(willOpen));
-          });
-        });
-      }
-    })();
-  </script>
-</body>
-</html>
