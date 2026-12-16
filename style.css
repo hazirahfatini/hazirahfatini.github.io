@@ -312,6 +312,14 @@ main.container {
 .acc-icon {
   color: var(--accent);
   font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1;
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.mini-card[open] .acc-icon {
+  transform: rotate(90deg);
 }
 
 .mini-body {
