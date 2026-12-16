@@ -44,7 +44,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(250, 249, 246, 0.92);
+  background: rgba(250, 249, 246, 0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -86,31 +86,34 @@ body {
   color: var(--text);
 }
 
+/* Tab navigasi atas — warna beza sikit supaya lebih menyerlah */
 .nav-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px;
-  padding: 4px;
-  background: var(--surface);
-  border: 1px solid var(--border);
+  gap: 5px;
+  padding: 5px;
+  background: #f6ece4;
+  border: 1px solid #e6cfc0;
   border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(24, 24, 27, 0.04);
 }
 
 .nav-links a {
   text-decoration: none;
-  color: var(--text-secondary);
+  color: var(--text);
   font-size: 0.84rem;
   font-weight: 600;
-  padding: 5px 12px;
+  padding: 5px 13px;
   border-radius: 999px;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
   white-space: nowrap;
 }
 
 .nav-links a:hover {
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 /* Sections */
@@ -221,14 +224,15 @@ main.container {
   margin-bottom: 16px;
 }
 
+/* Bubble skill — seragam & catchy tapi tak suram */
 .skill-pill {
-  background: var(--bg);
-  color: var(--text-secondary);
-  border: 1px solid var(--border);
+  background: #fdf3dc;
+  color: #3b2d12;
+  border: 1px solid #ecc97c;
   border-radius: 999px;
   padding: 4px 12px;
   font-size: 0.8rem;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .profile-actions {
@@ -237,7 +241,9 @@ main.container {
   gap: 10px;
 }
 
-.profile-actions a {
+/* Butang GitHub Profile & LinkedIn — warna sama */
+.profile-actions a,
+.profile-actions a.secondary-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -249,23 +255,14 @@ main.container {
   padding: 8px 16px;
   border-radius: 9px;
   border: 1px solid var(--accent);
-  transition: background-color 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 
-.profile-actions a:hover {
-  background: var(--accent-hover);
-}
-
-.profile-actions a.secondary-btn {
-  background: var(--surface);
-  color: var(--text);
-  border: 1px solid var(--border);
-}
-
+.profile-actions a:hover,
 .profile-actions a.secondary-btn:hover {
-  background: var(--accent-soft);
-  color: var(--accent);
-  border-color: var(--accent-border);
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  transform: translateY(-1px);
 }
 
 /* Shared Arrow Icon for Accordions */
