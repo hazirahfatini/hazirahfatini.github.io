@@ -1,15 +1,25 @@
 :root {
-  --bg: #faf9f6;
-  --surface: #ffffff;
-  --surface-open: #fffaf7;
-  --text: #18181b;
-  --text-secondary: #3f3f46;
-  --muted: #52525b;
-  --border: #e4e4e7;
-  --accent: #c25934;
-  --accent-hover: #a64624;
-  --accent-soft: #fdf1ec;
-  --accent-border: #eab8a6;
+  --bg: #121418;
+  --surface: #1a1d24;
+  --surface-elevated: #21252f;
+  --surface-open: #1e232d;
+  --text: #f3f4f6;
+  --text-secondary: #d1d5db;
+  --muted: #9ca3af;
+  --border: #2d323e;
+
+  /* Neon accents */
+  --neon-cyan: #22d3ee;
+  --neon-cyan-soft: rgba(34, 211, 238, 0.14);
+  --neon-cyan-border: rgba(34, 211, 238, 0.45);
+
+  --neon-lime: #a3e635;
+  --neon-lime-soft: rgba(163, 230, 53, 0.14);
+  --neon-lime-border: rgba(163, 230, 53, 0.45);
+
+  --neon-pink: #fb7185;
+  --neon-pink-soft: rgba(251, 113, 133, 0.14);
+  --neon-pink-border: rgba(251, 113, 133, 0.45);
 }
 
 *,
@@ -27,6 +37,9 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(34, 211, 238, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 88% 18%, rgba(163, 230, 53, 0.07) 0%, transparent 42%);
   color: var(--text);
   line-height: 1.6;
   min-height: 100vh;
@@ -44,8 +57,8 @@ body {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(250, 249, 246, 0.94);
-  backdrop-filter: blur(10px);
+  background: rgba(18, 20, 24, 0.88);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
 
@@ -70,13 +83,16 @@ body {
   max-width: 92px;
   object-fit: contain;
   display: block;
+  background: #ffffff;
+  padding: 3px 6px;
+  border-radius: 8px;
 }
 
 .kicker {
   display: block;
   font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--accent);
+  font-weight: 700;
+  color: var(--neon-cyan);
 }
 
 .brand-title {
@@ -86,34 +102,34 @@ body {
   color: var(--text);
 }
 
-/* Tab navigasi atas — warna beza sikit supaya lebih menyerlah */
+/* Tab navigasi atas */
 .nav-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 5px;
   padding: 5px;
-  background: #f6ece4;
-  border: 1px solid #e6cfc0;
+  background: var(--surface);
+  border: 1px solid var(--neon-cyan-border);
   border-radius: 999px;
-  box-shadow: 0 4px 12px rgba(24, 24, 27, 0.04);
+  box-shadow: 0 0 16px rgba(34, 211, 238, 0.08);
 }
 
 .nav-links a {
   text-decoration: none;
-  color: var(--text);
+  color: var(--text-secondary);
   font-size: 0.84rem;
   font-weight: 600;
   padding: 5px 13px;
   border-radius: 999px;
-  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
   white-space: nowrap;
 }
 
 .nav-links a:hover {
-  background: var(--accent);
-  color: #ffffff;
-  transform: translateY(-1px);
+  background: var(--neon-cyan);
+  color: #0b0d10;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.45);
 }
 
 /* Sections */
@@ -130,7 +146,7 @@ main.container {
   border: 1px solid var(--border);
   border-radius: 16px;
   padding: 24px 26px;
-  box-shadow: 0 4px 18px rgba(24, 24, 27, 0.03);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
 }
 
 .sec-header {
@@ -145,14 +161,15 @@ main.container {
   width: 32px;
   height: 32px;
   border-radius: 9px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  border: 1px solid var(--accent-border);
+  background: var(--neon-cyan-soft);
+  color: var(--neon-cyan);
+  border: 1px solid var(--neon-cyan-border);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-weight: 800;
   font-size: 0.9rem;
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.16);
 }
 
 .sec-header h2 {
@@ -181,15 +198,16 @@ main.container {
   height: 215px;
   object-fit: cover;
   border-radius: 14px;
-  border: 2px solid var(--accent-border);
+  border: 2px solid var(--neon-cyan-border);
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.15);
   display: block;
 }
 
 .profile-kicker {
   display: inline-block;
-  background: var(--accent-soft);
-  color: var(--accent);
-  border: 1px solid var(--accent-border);
+  background: var(--neon-pink-soft);
+  color: var(--neon-pink);
+  border: 1px solid var(--neon-pink-border);
   border-radius: 999px;
   padding: 3px 12px;
   font-size: 0.78rem;
@@ -224,11 +242,11 @@ main.container {
   margin-bottom: 16px;
 }
 
-/* Bubble skill — seragam & catchy tapi tak suram */
+/* Bubble skill — seragam neon lime atas dark grey */
 .skill-pill {
-  background: #fdf3dc;
-  color: #3b2d12;
-  border: 1px solid #ecc97c;
+  background: var(--neon-lime-soft);
+  color: var(--neon-lime);
+  border: 1px solid var(--neon-lime-border);
   border-radius: 999px;
   padding: 4px 12px;
   font-size: 0.8rem;
@@ -241,39 +259,42 @@ main.container {
   gap: 10px;
 }
 
-/* Butang GitHub Profile & LinkedIn — warna sama */
+/* Butang GitHub Profile & LinkedIn — warna sama neon cyan */
 .profile-actions a,
 .profile-actions a.secondary-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  background: var(--accent);
-  color: #ffffff;
+  background: var(--neon-cyan);
+  color: #0b0d10;
   font-size: 0.86rem;
-  font-weight: 600;
+  font-weight: 700;
   padding: 8px 16px;
   border-radius: 9px;
-  border: 1px solid var(--accent);
-  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  border: 1px solid var(--neon-cyan);
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.25);
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .profile-actions a:hover,
 .profile-actions a.secondary-btn:hover {
-  background: var(--accent-hover);
-  border-color: var(--accent-hover);
+  background: var(--neon-lime);
+  border-color: var(--neon-lime);
+  color: #0b0d10;
+  box-shadow: 0 0 16px rgba(163, 230, 53, 0.35);
   transform: translateY(-1px);
 }
 
 /* Shared Arrow Icon for Accordions */
 .acc-icon {
   flex-shrink: 0;
-  color: var(--accent);
+  color: var(--neon-cyan);
   font-weight: 700;
   font-size: 0.9rem;
   line-height: 1;
   display: inline-block;
-  transition: transform 0.15s ease;
+  transition: transform 0.15s ease, color 0.15s ease;
 }
 
 /* Part B: Learning Journey */
@@ -284,16 +305,22 @@ main.container {
 }
 
 .mini-card {
-  background: var(--bg);
+  background: var(--surface-elevated);
   border: 1px solid var(--border);
   border-radius: 12px;
   overflow: hidden;
   align-self: start;
+  transition: border-color 0.15s ease;
+}
+
+.mini-card:hover {
+  border-color: var(--neon-cyan-border);
 }
 
 .mini-card[open] {
   background: var(--surface-open);
-  border-color: var(--accent);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 16px rgba(34, 211, 238, 0.1);
 }
 
 .mini-summary {
@@ -314,12 +341,13 @@ main.container {
 }
 
 .mini-card[open] .mini-summary {
-  background: var(--accent-soft);
-  border-bottom: 1px solid var(--accent-border);
+  background: var(--neon-cyan-soft);
+  border-bottom: 1px solid var(--neon-cyan-border);
 }
 
 .mini-card[open] > .mini-summary .acc-icon {
   transform: rotate(90deg);
+  color: var(--neon-lime);
 }
 
 .mini-body {
@@ -341,7 +369,7 @@ main.container {
 }
 
 .work-card {
-  background: var(--bg);
+  background: var(--surface-elevated);
   border: 1px solid var(--border);
   border-radius: 14px;
   overflow: hidden;
@@ -349,13 +377,13 @@ main.container {
 }
 
 .work-card:hover {
-  border-color: var(--accent-border);
+  border-color: var(--neon-cyan-border);
 }
 
 .work-card[open] {
   background: var(--surface-open);
-  border-color: var(--accent);
-  box-shadow: 0 6px 20px rgba(194, 89, 52, 0.06);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 22px rgba(34, 211, 238, 0.12);
 }
 
 .work-summary {
@@ -373,12 +401,13 @@ main.container {
 }
 
 .work-card[open] > .work-summary {
-  background: var(--accent-soft);
-  border-bottom: 1px solid var(--accent-border);
+  background: var(--neon-cyan-soft);
+  border-bottom: 1px solid var(--neon-cyan-border);
 }
 
 .work-card[open] > .work-summary .acc-icon {
   transform: rotate(90deg);
+  color: var(--neon-lime);
 }
 
 .work-summary-main {
@@ -404,18 +433,18 @@ main.container {
   height: 28px;
   border-radius: 8px;
   font-size: 0.78rem;
-  font-weight: 700;
-  color: var(--accent);
+  font-weight: 800;
+  color: var(--neon-cyan);
   background: var(--surface);
-  border: 1px solid var(--accent-border);
+  border: 1px solid var(--neon-cyan-border);
   flex-shrink: 0;
   margin-top: 1px;
 }
 
 .work-card[open] > .work-summary .item-num {
-  background: var(--accent);
-  color: #ffffff;
-  border-color: var(--accent);
+  background: var(--neon-cyan);
+  color: #0b0d10;
+  border-color: var(--neon-cyan);
 }
 
 .work-title {
@@ -426,9 +455,9 @@ main.container {
 }
 
 .clo-chip {
-  background: var(--accent-soft);
-  color: var(--accent);
-  border: 1px solid var(--accent-border);
+  background: var(--neon-lime-soft);
+  color: var(--neon-lime);
+  border: 1px solid var(--neon-lime-border);
   border-radius: 999px;
   padding: 2px 10px;
   font-size: 0.72rem;
@@ -464,19 +493,21 @@ main.container {
   gap: 5px;
   padding: 5px 12px;
   border-radius: 8px;
-  border: 1px solid var(--accent-border);
+  border: 1px solid var(--neon-cyan-border);
   background: var(--surface);
-  color: var(--accent);
+  color: var(--neon-cyan);
   font-weight: 600;
   font-size: 0.8rem;
   text-decoration: none;
   white-space: nowrap;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .evidence-pill:hover {
-  background: var(--accent);
-  color: #ffffff;
+  background: var(--neon-cyan);
+  border-color: var(--neon-cyan);
+  color: #0b0d10;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.35);
 }
 
 /* Gallery */
@@ -494,6 +525,12 @@ main.container {
   border-radius: 10px;
   overflow: hidden;
   border: 1px solid var(--border);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.evidence-thumb:hover {
+  border-color: var(--neon-lime);
+  transform: translateY(-1px);
 }
 
 .evidence-thumb img {
@@ -506,7 +543,7 @@ main.container {
 /* Reflection Toggle Button Inside Work Card */
 .ref-toggle {
   margin-top: 14px;
-  border: 1px solid var(--accent-border);
+  border: 1px solid var(--neon-pink-border);
   border-radius: 10px;
   background: var(--surface);
   overflow: hidden;
@@ -522,8 +559,8 @@ main.container {
   gap: 8px;
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--accent);
-  background: var(--accent-soft);
+  color: var(--neon-pink);
+  background: var(--neon-pink-soft);
 }
 
 .ref-toggle-btn::-webkit-details-marker {
@@ -531,16 +568,18 @@ main.container {
 }
 
 .ref-toggle[open] > .ref-toggle-btn {
-  border-bottom: 1px solid var(--accent-border);
+  border-bottom: 1px solid var(--neon-pink-border);
 }
 
 .ref-toggle[open] > .ref-toggle-btn .acc-icon {
   transform: rotate(90deg);
+  color: var(--neon-pink);
 }
 
 .reflection-box {
   padding: 10px 12px;
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--neon-pink);
+  background: var(--surface-elevated);
 }
 
 .reflection-box p {
@@ -551,9 +590,9 @@ main.container {
 
 /* Summary & Sources */
 .summary-box {
-  background: var(--bg);
+  background: var(--surface-elevated);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--accent);
+  border-left: 4px solid var(--neon-lime);
   border-radius: 12px;
   padding: 14px 18px;
 }
@@ -578,7 +617,7 @@ main.container {
 }
 
 .source-list strong {
-  color: var(--text);
+  color: var(--neon-cyan);
 }
 
 .footer {
