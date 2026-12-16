@@ -1,22 +1,20 @@
 :root {
-  --bg: #1e2229;
-  --surface: #272c36;
-  --surface-elevated: #2f3542;
-  --surface-open: #2b313d;
+  --bg-top: #232832;
+  --bg-mid: #1b1f27;
+  --bg-bottom: #14181f;
+  --surface: #252a34;
+  --surface-elevated: #2e3440;
+  --surface-open: #29303c;
   --text: #f3f4f6;
   --text-secondary: #d1d5db;
   --muted: #9ca3af;
   --border: #3a4150;
 
-  /* 2 Main Accents: Warm Amber + Soft Cyan */
-  --amber: #f59e0b;
-  --amber-hover: #fbbf24;
-  --amber-soft: rgba(245, 158, 11, 0.14);
-  --amber-border: rgba(245, 158, 11, 0.42);
-
-  --cyan: #67e8f9;
-  --cyan-soft: rgba(103, 232, 249, 0.13);
-  --cyan-border: rgba(103, 232, 249, 0.38);
+  /* Single Cohesive Main Tone: Sage / Mint Green */
+  --accent: #6ee7b7;
+  --accent-strong: #34d399;
+  --accent-soft: rgba(110, 231, 183, 0.13);
+  --accent-border: rgba(110, 231, 183, 0.36);
 }
 
 *,
@@ -33,10 +31,12 @@ html {
 body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  background-color: var(--bg);
+  background-color: var(--bg-mid);
   background-image:
-    radial-gradient(circle at 12% 8%, rgba(245, 158, 11, 0.06) 0%, transparent 42%),
-    radial-gradient(circle at 88% 16%, rgba(103, 232, 249, 0.06) 0%, transparent 42%);
+    linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 48%, var(--bg-bottom) 100%),
+    radial-gradient(circle at 15% 10%, rgba(110, 231, 183, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 85% 88%, rgba(52, 211, 153, 0.07) 0%, transparent 45%);
+  background-attachment: fixed;
   color: var(--text);
   line-height: 1.6;
   min-height: 100vh;
@@ -54,7 +54,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(30, 34, 41, 0.92);
+  background: rgba(27, 31, 39, 0.88);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -89,7 +89,7 @@ body {
   display: block;
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--amber);
+  color: var(--accent);
 }
 
 .brand-title {
@@ -123,8 +123,8 @@ body {
 }
 
 .nav-links a:hover {
-  background: var(--amber);
-  color: #181a1f;
+  background: var(--accent);
+  color: #11151a;
 }
 
 /* Sections */
@@ -137,7 +137,7 @@ main.container {
 }
 
 .panel {
-  background: var(--surface);
+  background: rgba(37, 42, 52, 0.92);
   border: 1px solid var(--border);
   border-radius: 16px;
   padding: 24px 26px;
@@ -156,9 +156,9 @@ main.container {
   width: 32px;
   height: 32px;
   border-radius: 9px;
-  background: var(--cyan-soft);
-  color: var(--cyan);
-  border: 1px solid var(--cyan-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -192,15 +192,15 @@ main.container {
   height: 215px;
   object-fit: cover;
   border-radius: 14px;
-  border: 2px solid var(--amber-border);
+  border: 2px solid var(--accent-border);
   display: block;
 }
 
 .profile-kicker {
   display: inline-block;
-  background: var(--amber-soft);
-  color: var(--amber-hover);
-  border: 1px solid var(--amber-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
   border-radius: 999px;
   padding: 3px 12px;
   font-size: 0.78rem;
@@ -235,11 +235,11 @@ main.container {
   margin-bottom: 16px;
 }
 
-/* Bubble skill — seragam warm amber */
+/* Bubble skill — seragam satu tone sage/mint */
 .skill-pill {
-  background: var(--amber-soft);
-  color: var(--amber-hover);
-  border: 1px solid var(--amber-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
   border-radius: 999px;
   padding: 4px 12px;
   font-size: 0.8rem;
@@ -252,40 +252,40 @@ main.container {
   gap: 10px;
 }
 
-/* Butang GitHub Profile & LinkedIn — warna sama soft cyan */
+/* Butang GitHub Profile & LinkedIn — warna sama */
 .profile-actions a,
 .profile-actions a.secondary-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  background: var(--cyan);
-  color: #14181f;
+  background: var(--accent);
+  color: #11151a;
   font-size: 0.86rem;
   font-weight: 700;
   padding: 8px 16px;
   border-radius: 9px;
-  border: 1px solid var(--cyan);
+  border: 1px solid var(--accent);
   transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 
 .profile-actions a:hover,
 .profile-actions a.secondary-btn:hover {
-  background: var(--amber);
-  border-color: var(--amber);
-  color: #14181f;
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+  color: #11151a;
   transform: translateY(-1px);
 }
 
 /* Shared Arrow Icon for Accordions */
 .acc-icon {
   flex-shrink: 0;
-  color: var(--cyan);
+  color: var(--accent);
   font-weight: 700;
   font-size: 0.9rem;
   line-height: 1;
   display: inline-block;
-  transition: transform 0.15s ease, color 0.15s ease;
+  transition: transform 0.15s ease;
 }
 
 /* Part B: Learning Journey */
@@ -305,12 +305,12 @@ main.container {
 }
 
 .mini-card:hover {
-  border-color: var(--amber-border);
+  border-color: var(--accent-border);
 }
 
 .mini-card[open] {
   background: var(--surface-open);
-  border-color: var(--cyan);
+  border-color: var(--accent);
 }
 
 .mini-summary {
@@ -331,13 +331,12 @@ main.container {
 }
 
 .mini-card[open] .mini-summary {
-  background: var(--cyan-soft);
-  border-bottom: 1px solid var(--cyan-border);
+  background: var(--accent-soft);
+  border-bottom: 1px solid var(--accent-border);
 }
 
 .mini-card[open] > .mini-summary .acc-icon {
   transform: rotate(90deg);
-  color: var(--amber);
 }
 
 .mini-body {
@@ -367,12 +366,12 @@ main.container {
 }
 
 .work-card:hover {
-  border-color: var(--amber-border);
+  border-color: var(--accent-border);
 }
 
 .work-card[open] {
   background: var(--surface-open);
-  border-color: var(--cyan);
+  border-color: var(--accent);
 }
 
 .work-summary {
@@ -390,13 +389,12 @@ main.container {
 }
 
 .work-card[open] > .work-summary {
-  background: var(--cyan-soft);
-  border-bottom: 1px solid var(--cyan-border);
+  background: var(--accent-soft);
+  border-bottom: 1px solid var(--accent-border);
 }
 
 .work-card[open] > .work-summary .acc-icon {
   transform: rotate(90deg);
-  color: var(--amber);
 }
 
 .work-summary-main {
@@ -423,17 +421,17 @@ main.container {
   border-radius: 8px;
   font-size: 0.78rem;
   font-weight: 800;
-  color: var(--cyan);
+  color: var(--accent);
   background: var(--surface);
-  border: 1px solid var(--cyan-border);
+  border: 1px solid var(--accent-border);
   flex-shrink: 0;
   margin-top: 1px;
 }
 
 .work-card[open] > .work-summary .item-num {
-  background: var(--cyan);
-  color: #14181f;
-  border-color: var(--cyan);
+  background: var(--accent);
+  color: #11151a;
+  border-color: var(--accent);
 }
 
 .work-title {
@@ -444,9 +442,9 @@ main.container {
 }
 
 .clo-chip {
-  background: var(--amber-soft);
-  color: var(--amber-hover);
-  border: 1px solid var(--amber-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
   border-radius: 999px;
   padding: 2px 10px;
   font-size: 0.72rem;
@@ -482,9 +480,9 @@ main.container {
   gap: 5px;
   padding: 5px 12px;
   border-radius: 8px;
-  border: 1px solid var(--cyan-border);
+  border: 1px solid var(--accent-border);
   background: var(--surface);
-  color: var(--cyan);
+  color: var(--accent);
   font-weight: 600;
   font-size: 0.8rem;
   text-decoration: none;
@@ -493,9 +491,9 @@ main.container {
 }
 
 .evidence-pill:hover {
-  background: var(--cyan);
-  border-color: var(--cyan);
-  color: #14181f;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #11151a;
 }
 
 /* Gallery */
@@ -517,7 +515,7 @@ main.container {
 }
 
 .evidence-thumb:hover {
-  border-color: var(--amber);
+  border-color: var(--accent);
 }
 
 .evidence-thumb img {
@@ -530,7 +528,7 @@ main.container {
 /* Reflection Toggle Button Inside Work Card */
 .ref-toggle {
   margin-top: 14px;
-  border: 1px solid var(--amber-border);
+  border: 1px solid var(--accent-border);
   border-radius: 10px;
   background: var(--surface);
   overflow: hidden;
@@ -546,8 +544,8 @@ main.container {
   gap: 8px;
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--amber-hover);
-  background: var(--amber-soft);
+  color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .ref-toggle-btn::-webkit-details-marker {
@@ -555,17 +553,16 @@ main.container {
 }
 
 .ref-toggle[open] > .ref-toggle-btn {
-  border-bottom: 1px solid var(--amber-border);
+  border-bottom: 1px solid var(--accent-border);
 }
 
 .ref-toggle[open] > .ref-toggle-btn .acc-icon {
   transform: rotate(90deg);
-  color: var(--amber);
 }
 
 .reflection-box {
   padding: 10px 12px;
-  border-left: 3px solid var(--amber);
+  border-left: 3px solid var(--accent);
   background: var(--surface-elevated);
 }
 
@@ -579,7 +576,7 @@ main.container {
 .summary-box {
   background: var(--surface-elevated);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--amber);
+  border-left: 4px solid var(--accent);
   border-radius: 12px;
   padding: 14px 18px;
 }
@@ -604,7 +601,7 @@ main.container {
 }
 
 .source-list strong {
-  color: var(--amber-hover);
+  color: var(--accent);
 }
 
 .footer {
