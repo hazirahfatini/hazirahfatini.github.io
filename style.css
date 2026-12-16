@@ -4,17 +4,17 @@
   --bg-bottom: #14181f;
   --surface: #252a34;
   --surface-elevated: #2e3440;
-  --surface-open: #29303c;
+  --surface-open: #2c2731;
   --text: #f3f4f6;
   --text-secondary: #d1d5db;
   --muted: #9ca3af;
   --border: #3a4150;
 
-  /* Single Cohesive Main Tone: Sage / Mint Green */
-  --accent: #6ee7b7;
-  --accent-strong: #34d399;
-  --accent-soft: rgba(110, 231, 183, 0.13);
-  --accent-border: rgba(110, 231, 183, 0.36);
+  /* Single Cohesive Main Tone: Rose Pink / Coral Red */
+  --accent: #fb7185;
+  --accent-strong: #f43f5e;
+  --accent-soft: rgba(251, 113, 133, 0.14);
+  --accent-border: rgba(251, 113, 133, 0.38);
 }
 
 *,
@@ -34,8 +34,8 @@ body {
   background-color: var(--bg-mid);
   background-image:
     linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 48%, var(--bg-bottom) 100%),
-    radial-gradient(circle at 15% 10%, rgba(110, 231, 183, 0.08) 0%, transparent 40%),
-    radial-gradient(circle at 85% 88%, rgba(52, 211, 153, 0.07) 0%, transparent 45%);
+    radial-gradient(circle at 15% 10%, rgba(251, 113, 133, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 85% 88%, rgba(244, 63, 94, 0.07) 0%, transparent 45%);
   background-attachment: fixed;
   color: var(--text);
   line-height: 1.6;
@@ -124,7 +124,7 @@ body {
 
 .nav-links a:hover {
   background: var(--accent);
-  color: #11151a;
+  color: #16090d;
 }
 
 /* Sections */
@@ -235,7 +235,7 @@ main.container {
   margin-bottom: 16px;
 }
 
-/* Bubble skill — seragam satu tone sage/mint */
+/* Bubble skill — seragam satu tone pink/merah coral */
 .skill-pill {
   background: var(--accent-soft);
   color: var(--accent);
@@ -260,7 +260,7 @@ main.container {
   justify-content: center;
   text-decoration: none;
   background: var(--accent);
-  color: #11151a;
+  color: #16090d;
   font-size: 0.86rem;
   font-weight: 700;
   padding: 8px 16px;
@@ -273,7 +273,7 @@ main.container {
 .profile-actions a.secondary-btn:hover {
   background: var(--accent-strong);
   border-color: var(--accent-strong);
-  color: #11151a;
+  color: #ffffff;
   transform: translateY(-1px);
 }
 
@@ -430,7 +430,7 @@ main.container {
 
 .work-card[open] > .work-summary .item-num {
   background: var(--accent);
-  color: #11151a;
+  color: #16090d;
   border-color: var(--accent);
 }
 
@@ -493,7 +493,7 @@ main.container {
 .evidence-pill:hover {
   background: var(--accent);
   border-color: var(--accent);
-  color: #11151a;
+  color: #16090d;
 }
 
 /* Gallery */
